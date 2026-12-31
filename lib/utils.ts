@@ -12,6 +12,18 @@ export const formatDate = (date: Date) =>
     year: "numeric",
   }).format(date)
 
+const DAY_FORMAT = new Intl.DateTimeFormat("en-GB", {
+  day: "numeric",
+  month: "short",
+  year: "numeric",
+})
+
+/** "6 Jun 2026", or "26–27 Jun 2026" for a span. */
+export const formatDaySpan = (start: Date, finish: Date = start) =>
+  start.getTime() === finish.getTime()
+    ? DAY_FORMAT.format(start)
+    : DAY_FORMAT.formatRange(start, finish)
+
 export const getMDXSlug = (slug: string) => slug.replace(/\.(md|mdx)$/i, "")
 
 export const formatDateRange = (startDate: Date, finishDate: Date): string => {

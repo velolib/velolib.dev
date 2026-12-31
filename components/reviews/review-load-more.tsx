@@ -87,10 +87,20 @@ const EMPTY_FILTERS: FacetFilters = {
   format: [],
   genre: [],
   status: [],
+  spoilers: [],
   quality: [],
   enjoyment: [],
   impact: [],
 }
+
+// The list opens filtered to anime. An explicitly emptied facet is written to
+// the URL as `<key>=all`, so it doesn't fall back to the default on reload.
+const DEFAULT_FILTERS: FacetFilters = {
+  ...EMPTY_FILTERS,
+  medium: ["Anime"],
+}
+
+const ALL_PARAM_VALUE = "all"
 
 const FACET_OPTIONS = Object.fromEntries(
   REVIEW_FILTER_SECTIONS.flatMap((section) =>
@@ -132,7 +142,9 @@ function readUrlState(search: string): UrlState {
     filters: Object.fromEntries(
       FACET_KEYS.map((key) => [
         key,
-        readList(key).filter((value) => FACET_OPTIONS[key].includes(value)),
+        params.has(key)
+          ? readList(key).filter((value) => FACET_OPTIONS[key].includes(value))
+          : DEFAULT_FILTERS[key],
       ])
     ) as FacetFilters,
     ratings: readList("rating")
@@ -158,9 +170,19 @@ function buildUrlSearch(state: UrlState) {
   }
 
   for (const key of FACET_KEYS) {
-    if (state.filters[key].length > 0) {
-      parts.push(`${key}=${state.filters[key].map(encode).join(",")}`)
+    const values = state.filters[key]
+    const defaults = DEFAULT_FILTERS[key]
+    const isDefault =
+      values.length === defaults.length &&
+      values.every((value) => defaults.includes(value))
+
+    if (isDefault) {
+      continue
     }
+
+    parts.push(
+      `${key}=${values.length > 0 ? values.map(encode).join(",") : ALL_PARAM_VALUE}`
+    )
   }
 
   if (state.ratings.length > 0) {
@@ -415,7 +437,7 @@ export function ReviewLoadMore({
   const [query, setQuery] = useState("")
   const [debouncedQuery, setDebouncedQuery] = useState("")
   const [fuzzyMatchingEnabled, setFuzzyMatchingEnabled] = useState(true)
-  const [filters, setFilters] = useState<FacetFilters>(EMPTY_FILTERS)
+  const [filters, setFilters] = useState<FacetFilters>(DEFAULT_FILTERS)
   const [ratings, setRatings] = useState<number[]>([])
   const [sortMode, setSortMode] = useState<SortMode>("curated")
   const [sortOverrideDuringSearch, setSortOverrideDuringSearch] =

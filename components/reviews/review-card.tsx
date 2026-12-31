@@ -45,6 +45,16 @@ export function ReviewCard({
             </span>
           ) : null}
 
+          {review.spoilers !== "none" ? (
+            <div className="dark absolute top-4 right-4 z-10">
+              <ReviewBadge
+                type="spoilers"
+                value={review.spoilers}
+                className="bg-black/50 backdrop-blur-sm"
+              />
+            </div>
+          ) : null}
+
           <div className="absolute inset-0 bg-linear-to-t from-black/80 to-transparent to-70%" />
 
           <div className="absolute inset-x-0 bottom-0 space-y-3 p-4 sm:p-5">

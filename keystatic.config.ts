@@ -5,7 +5,10 @@ import {
   REVIEW_GENRES,
   REVIEW_IMPACTS,
   REVIEW_MEDIUMS,
+  REVIEW_PART_KINDS,
   REVIEW_QUALITIES,
+  REVIEW_SPOILER_LABELS,
+  REVIEW_SPOILERS,
   REVIEW_STATUSES,
 } from "./lib/review-taxonomy"
 import { block } from "@keystatic/core/content-components"
@@ -27,9 +30,17 @@ const MEDIUMS = REVIEW_MEDIUMS.map((medium) => ({
   label: medium,
   value: medium,
 }))
+const PART_KINDS = REVIEW_PART_KINDS.map((kind) => ({
+  label: kind,
+  value: kind,
+}))
 const QUALITIES = REVIEW_QUALITIES.map((quality) => ({
   label: quality,
   value: quality,
+}))
+const SPOILERS = REVIEW_SPOILERS.map((spoilers) => ({
+  label: REVIEW_SPOILER_LABELS[spoilers],
+  value: spoilers,
 }))
 const STATUSES = REVIEW_STATUSES.map((status) => ({
   label: status,
@@ -41,6 +52,23 @@ const keystaticComponents = {
     label: "SpotifyEmbed",
     schema: {
       uri: fields.text({ label: "Spotify ID" }),
+    },
+  }),
+  Rewatched: block({
+    label: "Rewatched",
+    schema: {
+      part: fields.text({
+        label: "Part",
+        description: "Optional, e.g. Season 1 or a movie's name",
+      }),
+      start: fields.date({
+        label: "Start Date",
+        validation: { isRequired: true },
+      }),
+      finish: fields.date({
+        label: "Finish Date",
+        description: "Leave empty for a single day",
+      }),
     },
   }),
 }
@@ -89,8 +117,60 @@ export default config({
         aka: fields.array(fields.text({ label: "Also Known As" }), {
           label: "Also Known As",
         }),
-        startDate: fields.date({ label: "Start Date" }),
-        finishDate: fields.date({ label: "Finish Date" }),
+        startDate: fields.date({
+          label: "Start Date",
+          description: "Leave empty when Parts are set",
+        }),
+        finishDate: fields.date({
+          label: "Finish Date",
+          description: "Leave empty when Parts are set",
+        }),
+        parts: fields.array(
+          fields.object({
+            kind: fields.select({
+              label: "Kind",
+              options: PART_KINDS,
+              defaultValue: REVIEW_PART_KINDS[0],
+            }),
+            number: fields.integer({
+              label: "Number",
+              description: "Season number. Leave empty for movies",
+            }),
+            name: fields.text({
+              label: "Name",
+              description: "Optional, e.g. Ultra Romantic or Reze Arc",
+            }),
+            startDate: fields.date({ label: "Start Date" }),
+            finishDate: fields.date({
+              label: "Finish Date",
+              description: "Last watched date while still watching",
+            }),
+            status: fields.select({
+              label: "Status",
+              description: "Only shown when it isn't Finished",
+              options: STATUSES,
+              defaultValue: REVIEW_STATUSES[0],
+            }),
+            approximate: fields.checkbox({
+              label: "Approximate dates",
+              description: "Dates are from memory, shown as month only",
+            }),
+          }),
+          {
+            label: "Parts",
+            description:
+              "Seasons, movies and OVAs in watch order. When set, the review's dates come from these",
+            itemLabel: ({ fields: part }) =>
+              [
+                part.number.value
+                  ? `${part.kind.value} ${part.number.value}`
+                  : part.kind.value,
+                part.name.value,
+              ]
+                .filter(Boolean)
+                .join(" · "),
+          }
+        ),
         shortReview: fields.text({ label: "Short Review" }),
         poster: fields.image({
           label: "Poster Image",
@@ -117,6 +197,13 @@ export default config({
           label: "Impact",
           options: IMPACTS,
           defaultValue: REVIEW_IMPACTS[0],
+        }),
+        spoilers: fields.select({
+          label: "Spoilers",
+          description:
+            "Minor: mid-story events and arcs. Major: endings, twists, deaths, who ends up with whom.",
+          options: SPOILERS,
+          defaultValue: REVIEW_SPOILERS[0],
         }),
         status: fields.select({
           label: "Status",

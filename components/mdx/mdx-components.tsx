@@ -4,6 +4,7 @@ import type { SlimReview } from "@/lib/content"
 
 import { ReviewLink } from "./review-link"
 import { SpotifyEmbed } from "./review-spotify-embed"
+import { Rewatched } from "./rewatched"
 import GithubSlugger from "github-slugger"
 import React from "react"
 import Link from "next/link"
@@ -104,6 +105,7 @@ export function createMdxComponents(): MDXComponents {
     h6: heading("h6"),
     a: ({ href, ...props }) => <Link href={href ?? "#"} {...props} />,
     SpotifyEmbed: SpotifyEmbed,
+    Rewatched: Rewatched,
   }
 }
 

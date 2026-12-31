@@ -15,9 +15,31 @@ import {
   REVIEW_GENRES,
   REVIEW_IMPACTS,
   REVIEW_MEDIUMS,
+  REVIEW_PART_KINDS,
   REVIEW_QUALITIES,
+  REVIEW_SPOILERS,
   REVIEW_STATUSES,
 } from "./lib/review-taxonomy"
+import { resolveReviewDates } from "./lib/review-parts"
+
+// Keystatic writes empty optional fields as null or "".
+const blankToUndefined = (value: unknown) =>
+  value == null || value === "" ? undefined : value
+
+const optionalDate = z.preprocess(blankToUndefined, z.coerce.date().optional())
+
+const reviewPart = z.object({
+  kind: z.enum(REVIEW_PART_KINDS),
+  number: z.preprocess(
+    blankToUndefined,
+    z.number().int().positive().optional()
+  ),
+  name: z.preprocess(blankToUndefined, z.string().optional()),
+  startDate: optionalDate,
+  finishDate: optionalDate,
+  status: z.preprocess(blankToUndefined, z.enum(REVIEW_STATUSES).optional()),
+  approximate: z.preprocess(blankToUndefined, z.boolean().default(false)),
+})
 
 type TocEntry = {
   level: number
@@ -112,25 +134,54 @@ const reviews = defineCollection({
   parser: "frontmatter-only",
   schema: z.object({
     title: z.string(),
-    startDate: z.coerce.date(),
-    finishDate: z.coerce.date(),
+    startDate: optionalDate,
+    finishDate: optionalDate,
+    parts: z.preprocess(blankToUndefined, z.array(reviewPart).default([])),
     aka: z.preprocess(
       (value) => (value == null ? [] : value),
       z.array(z.string()).default([])
     ),
-    shortReview: z.string(),
+    // Optional so an unrated draft is skipped in transform instead of
+    // failing the whole build (which takes down every route, Keystatic too).
+    shortReview: z.preprocess(blankToUndefined, z.string().optional()),
     poster: z.string(),
     backdrop: z.string(),
-    overallRating: z.number().min(0).max(10),
-    quality: z.enum(REVIEW_QUALITIES),
-    enjoyment: z.enum(REVIEW_ENJOYMENTS),
-    impact: z.enum(REVIEW_IMPACTS),
+    overallRating: z.preprocess(
+      blankToUndefined,
+      z.number().min(0).max(10).optional()
+    ),
+    quality: z.preprocess(blankToUndefined, z.enum(REVIEW_QUALITIES).optional()),
+    enjoyment: z.preprocess(
+      blankToUndefined,
+      z.enum(REVIEW_ENJOYMENTS).optional()
+    ),
+    impact: z.preprocess(blankToUndefined, z.enum(REVIEW_IMPACTS).optional()),
+    spoilers: z.enum(REVIEW_SPOILERS),
     status: z.enum(REVIEW_STATUSES),
     medium: z.enum(REVIEW_MEDIUMS),
     formats: z.array(z.enum(REVIEW_FORMATS)).min(1),
     genres: z.array(z.enum(REVIEW_GENRES)).min(1).max(3),
   }),
-  transform: async ({ _meta, ...review }) => {
+  transform: async ({ _meta, ...draft }, { skip }) => {
+    const { shortReview, overallRating, quality, enjoyment, impact } = draft
+    if (
+      shortReview === undefined ||
+      overallRating === undefined ||
+      quality === undefined ||
+      enjoyment === undefined ||
+      impact === undefined
+    ) {
+      return skip("unrated draft")
+    }
+    const review = {
+      ...draft,
+      shortReview,
+      overallRating,
+      quality,
+      enjoyment,
+      impact,
+    }
+
     const [source, mdxContent] = await Promise.all([
       readCollectionSource("reviews", _meta.filePath),
       Promise.resolve(
@@ -142,6 +193,7 @@ const reviews = defineCollection({
 
     return {
       ...review,
+      ...resolveReviewDates(review, _meta.filePath),
       slug,
       mdxContent,
       toc: extractToc(source),

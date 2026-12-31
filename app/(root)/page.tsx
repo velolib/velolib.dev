@@ -33,6 +33,7 @@ export default function Page() {
     .map(slimPost) satisfies SlimPost[]
 
   const latestReviews = allReviews
+    .filter((review) => review.medium === "Anime")
     .sort((a, b) => curatedSort(a, b))
     .slice(0, INITIAL_REVIEW_COUNT)
     .map(slimReview) satisfies SlimReview[]

@@ -29,6 +29,7 @@ import {
   ListVideo,
   Meh,
   MessageCircleMore,
+  OctagonAlert,
   Palette,
   Panda,
   Pizza,
@@ -37,6 +38,7 @@ import {
   Rose,
   Scale,
   ScrollText,
+  ShieldCheck,
   Skull,
   Smartphone,
   Smile,
@@ -44,6 +46,7 @@ import {
   Swords,
   Theater,
   Trash2,
+  TriangleAlert,
   Tv,
   Wind,
   type LucideIcon,
@@ -55,6 +58,7 @@ import type {
   REVIEW_IMPACTS,
   REVIEW_MEDIUMS,
   REVIEW_QUALITIES,
+  REVIEW_SPOILERS,
   REVIEW_STATUSES,
 } from "@/lib/review-taxonomy"
 
@@ -131,6 +135,12 @@ export const GENRE_ICONS = {
   "Slice of Life": Coffee,
 } satisfies Record<(typeof REVIEW_GENRES)[number], LucideIcon>
 
+export const SPOILER_ICONS = {
+  none: ShieldCheck,
+  minor: TriangleAlert,
+  major: OctagonAlert,
+} satisfies Record<(typeof REVIEW_SPOILERS)[number], LucideIcon>
+
 const REVIEW_ICONS: Record<string, Record<string, LucideIcon>> = {
   quality: QUALITY_ICONS,
   enjoyment: ENJOYMENT_ICONS,
@@ -139,6 +149,7 @@ const REVIEW_ICONS: Record<string, Record<string, LucideIcon>> = {
   medium: MEDIUM_ICONS,
   format: FORMAT_ICONS,
   genre: GENRE_ICONS,
+  spoilers: SPOILER_ICONS,
 }
 
 export function getReviewIcon(type: string, value: string | number) {

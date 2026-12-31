@@ -5,6 +5,7 @@ import type {
   REVIEW_IMPACTS,
   REVIEW_MEDIUMS,
   REVIEW_QUALITIES,
+  REVIEW_SPOILERS,
   REVIEW_STATUSES,
 } from "@/lib/review-taxonomy"
 
@@ -147,6 +148,12 @@ export const GENRE_TONES = {
   "Slice of Life": "orange",
 } satisfies Record<(typeof REVIEW_GENRES)[number], ToneColor>
 
+export const SPOILER_TONES = {
+  none: "teal",
+  minor: "amber",
+  major: "red",
+} satisfies Record<(typeof REVIEW_SPOILERS)[number], ToneColor>
+
 const REVIEW_TONES: Record<string, Record<string, ToneColor>> = {
   quality: QUALITY_TONES,
   enjoyment: ENJOYMENT_TONES,
@@ -155,6 +162,7 @@ const REVIEW_TONES: Record<string, Record<string, ToneColor>> = {
   medium: MEDIUM_TONES,
   format: FORMAT_TONES,
   genre: GENRE_TONES,
+  spoilers: SPOILER_TONES,
 }
 
 export function getRatingTone(rating: number): ToneColor {

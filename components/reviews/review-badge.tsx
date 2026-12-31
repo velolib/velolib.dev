@@ -7,6 +7,7 @@ import {
 import { Badge } from "@/components/ui/badge"
 import { Star } from "lucide-react"
 import { getReviewIcon } from "@/lib/review-icons"
+import { REVIEW_SPOILER_LABELS } from "@/lib/review-taxonomy"
 import {
   TONE_CLASSES,
   TONE_ICON_CLASSES,
@@ -24,6 +25,7 @@ export type ReviewBadgeType =
   | "format"
   | "genre"
   | "status"
+  | "spoilers"
 
 interface ReviewBadgeProps extends HTMLAttributes<HTMLSpanElement> {
   value: string | number
@@ -63,7 +65,10 @@ export default function ReviewBadge({
     >
       {icon &&
         createElement(icon, { "aria-hidden": true, className: iconClass })}
-      {children ?? value}
+      {children ??
+        (type === "spoilers"
+          ? REVIEW_SPOILER_LABELS[value as keyof typeof REVIEW_SPOILER_LABELS]
+          : value)}
       {type === "rating" && (
         <Star
           className={["h-3 w-3", iconClass].filter(Boolean).join(" ")}

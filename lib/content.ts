@@ -28,6 +28,7 @@ export interface SlimReview {
     | "quality"
     | "enjoyment"
     | "impact"
+    | "spoilers"
     | "status"
     | "medium"
     | "formats"
@@ -64,6 +65,7 @@ export function slimReview(review: Review): SlimReview {
       quality: review.quality,
       enjoyment: review.enjoyment,
       impact: review.impact,
+      spoilers: review.spoilers,
       status: review.status,
       medium: review.medium,
       formats: review.formats,

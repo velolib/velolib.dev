@@ -7,6 +7,8 @@ import { ArrowRight, CalendarDays, Star } from "lucide-react"
 import { allReviews } from "content-collections"
 import ReviewBadge from "@/components/reviews/review-badge"
 import { ReviewCard } from "@/components/reviews/review-card"
+import { ReviewTimeline } from "@/components/reviews/review-timeline"
+import { SpoilerNotice } from "@/components/reviews/spoiler-notice"
 import { formatDateRange } from "@/lib/utils"
 import ReturnToTop from "@/components/shared/return-to-top"
 import { BackLink } from "@/components/shared/back-link"
@@ -205,10 +207,13 @@ export default async function ReviewPage({ params }: Props) {
                   {review.aka.join(" · ")}
                 </p>
               )}
-              <p className="flex items-center gap-2 text-xs font-medium tracking-[0.2em] text-muted-foreground uppercase">
-                <CalendarDays className="size-3.5 text-sky-600 dark:text-sky-300" />
-                {formatDateRange(review.startDate, review.finishDate)}
-              </p>
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+                <p className="flex items-center gap-2 text-xs font-medium tracking-[0.2em] text-muted-foreground uppercase">
+                  <CalendarDays className="size-3.5 text-sky-600 dark:text-sky-300" />
+                  {formatDateRange(review.startDate, review.finishDate)}
+                </p>
+                <ReviewBadge type="spoilers" value={review.spoilers} />
+              </div>
             </div>
           </div>
 
@@ -278,10 +283,13 @@ export default async function ReviewPage({ params }: Props) {
               </Link>
             </div>
           </div>
+
+          {review.parts.length > 0 && <ReviewTimeline parts={review.parts} />}
         </div>
       </header>
 
       <ArticleBody toc={review.toc ?? []}>
+        <SpoilerNotice spoilers={review.spoilers} />
         <MdxContent components={reviewMdxComponents} />
       </ArticleBody>
 
