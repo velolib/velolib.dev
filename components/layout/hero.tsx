@@ -1,7 +1,10 @@
 "use client"
 
+import Image from "next/image"
+import Link from "next/link"
 import { motion, useReducedMotion } from "motion/react"
 import {
+  ArrowRight,
   Award,
   BadgeCheck,
   Code,
@@ -91,9 +94,11 @@ export interface HeroProps {
     reviews: number
     projects: number
   }
+  /** The newest velolib Annual volume. */
+  annual: { year: number; href: string }
 }
 
-export function Hero({ counts }: HeroProps) {
+export function Hero({ counts, annual }: HeroProps) {
   const reduceMotion = useReducedMotion()
 
   const stats = [
@@ -206,6 +211,31 @@ export function Hero({ counts }: HeroProps) {
                 </Tooltip>
               )
             })}
+          </motion.div>
+
+          <motion.div {...fadeUp(0.55)}>
+            <Link
+              href={annual.href}
+              className="group flex w-full max-w-md items-center gap-3 rounded-2xl border bg-card p-3 pr-5 transition-colors outline-none sm:gap-4 hover:border-primary focus-visible:ring-[3px] focus-visible:ring-ring/50"
+            >
+              <Image
+                src={`/images/annual/${annual.year}/og.jpg`}
+                alt=""
+                width={1200}
+                height={630}
+                sizes="112px"
+                className="w-22 shrink-0 rounded-lg sm:w-28"
+              />
+              <span className="min-w-0 flex-1 space-y-1">
+                <span className="block font-serif text-lg leading-tight font-bold">
+                  velolib Annual {annual.year}
+                </span>
+                <span className="block text-sm text-muted-foreground">
+                  My yearly recap
+                </span>
+              </span>
+              <ArrowRight className="size-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5" />
+            </Link>
           </motion.div>
         </div>
 

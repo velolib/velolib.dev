@@ -38,3 +38,5 @@ next-env.d.ts
 # mine
 .content-collections
 .scratch
+# velolib Annual exports (scripts/annual/export-ig.ts)
+/exports

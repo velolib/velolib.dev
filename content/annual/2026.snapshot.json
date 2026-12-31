@@ -1,0 +1,2973 @@
+{
+  "year": 2026,
+  "generatedAt": "2026-12-31T12:08:31.354Z",
+  "cutoff": "2026-12-31T12:08:31.354Z",
+  "timeZoneOffsetHours": 8,
+  "watching": {
+    "titles": [
+      {
+        "slug": "the-fragrant-flower-blooms-with-dignity",
+        "title": "The Fragrant Flower Blooms with Dignity",
+        "poster": "/images/reviews/the-fragrant-flower-blooms-with-dignity/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Drama",
+          "Comedy"
+        ],
+        "quality": "Mid-Slop",
+        "enjoyment": "Liked it",
+        "impact": "Forgettable",
+        "rating": 7,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-01-05",
+        "finish": "2026-01-07"
+      },
+      {
+        "slug": "bocchi-the-rock",
+        "title": "BOCCHI THE ROCK!",
+        "poster": "/images/reviews/bocchi-the-rock/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-01-13",
+        "finish": "2026-01-16"
+      },
+      {
+        "slug": "horimiya",
+        "title": "Horimiya",
+        "poster": "/images/reviews/horimiya/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Forgettable",
+        "rating": 7,
+        "status": "Finished",
+        "pieces": 2,
+        "start": "2026-02-04",
+        "finish": "2026-02-07"
+      },
+      {
+        "slug": "komi-can-t-communicate",
+        "title": "Komi Can't Communicate",
+        "poster": "/images/reviews/komi-can-t-communicate/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "quality": "Gem-Slop",
+        "enjoyment": "Liked it",
+        "impact": "Forgettable",
+        "rating": 7,
+        "status": "Canceled",
+        "pieces": 2,
+        "start": "2026-02-10",
+        "finish": "2026-02-13"
+      },
+      {
+        "slug": "insomniacs-after-school",
+        "title": "Insomniacs After School",
+        "poster": "/images/reviews/insomniacs-after-school/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Slice of Life",
+          "Comedy"
+        ],
+        "quality": "Gem-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-02-15",
+        "finish": "2026-02-17"
+      },
+      {
+        "slug": "pseudo-harem",
+        "title": "Pseudo Harem",
+        "poster": "/images/reviews/pseudo-harem/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Fleeting",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-03-05",
+        "finish": "2026-03-07"
+      },
+      {
+        "slug": "alya-sometimes-hides-her-feelings-in-russian",
+        "title": "Alya Sometimes Hides Her Feelings in Russian",
+        "poster": "/images/reviews/alya-sometimes-hides-her-feelings-in-russian/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "quality": "Slop-Slop",
+        "enjoyment": "Loved it",
+        "impact": "Forgettable",
+        "rating": 8,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-03-08",
+        "finish": "2026-03-10"
+      },
+      {
+        "slug": "makeine-too-many-losing-heroines",
+        "title": "Makeine: Too Many Losing Heroines!",
+        "poster": "/images/reviews/makeine-too-many-losing-heroines/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy",
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-03-12",
+        "finish": "2026-03-13"
+      },
+      {
+        "slug": "violet-evergarden",
+        "title": "Violet Evergarden",
+        "poster": "/images/reviews/violet-evergarden/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series",
+          "Movie"
+        ],
+        "genres": [
+          "Drama",
+          "Romance",
+          "Fantasy"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 3,
+        "start": "2026-01-19",
+        "finish": "2026-03-15"
+      },
+      {
+        "slug": "days-with-my-stepsister",
+        "title": "Days with My Stepsister",
+        "poster": "/images/reviews/days-with-my-stepsister/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Drama"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 9,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-03-16",
+        "finish": "2026-03-16"
+      },
+      {
+        "slug": "umamusume-cinderella-gray",
+        "title": "Umamusume: Cinderella Gray",
+        "poster": "/images/reviews/umamusume-cinderella-gray/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Action",
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-03-18",
+        "finish": "2026-03-19"
+      },
+      {
+        "slug": "more-than-a-married-couple-but-not-lovers",
+        "title": "More Than a Married Couple, But Not Lovers",
+        "poster": "/images/reviews/more-than-a-married-couple-but-not-lovers/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy",
+          "Drama"
+        ],
+        "quality": "Slop-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 9,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-03-20",
+        "finish": "2026-03-20"
+      },
+      {
+        "slug": "cosmic-princess-kaguya",
+        "title": "Cosmic Princess Kaguya!",
+        "poster": "/images/reviews/cosmic-princess-kaguya/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Fantasy",
+          "Romance"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Liked it",
+        "impact": "Memorable",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-03-21",
+        "finish": "2026-03-21"
+      },
+      {
+        "slug": "wash-it-all-away",
+        "title": "Wash It All Away",
+        "poster": "/images/reviews/wash-it-all-away/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy"
+        ],
+        "quality": "Mid-Slop",
+        "enjoyment": "Meh",
+        "impact": "Forgettable",
+        "rating": 5,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-03-17",
+        "finish": "2026-03-24"
+      },
+      {
+        "slug": "frieren-beyond-journey-s-end",
+        "title": "Frieren: Beyond Journey's End",
+        "poster": "/images/reviews/frieren-beyond-journey-s-end/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Fantasy",
+          "Drama"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 10,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-01-17",
+        "finish": "2026-03-28"
+      },
+      {
+        "slug": "sonny-boy",
+        "title": "Sonny Boy",
+        "poster": "/images/reviews/sonny-boy/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Drama",
+          "Sci-Fi"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-03-28",
+        "finish": "2026-03-29"
+      },
+      {
+        "slug": "weathering-with-you",
+        "title": "Weathering With You",
+        "poster": "/images/reviews/weathering-with-you/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Fantasy",
+          "Romance",
+          "Drama"
+        ],
+        "quality": "Gem-Mid",
+        "enjoyment": "Liked it",
+        "impact": "Fleeting",
+        "rating": 6,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-03-30",
+        "finish": "2026-03-30"
+      },
+      {
+        "slug": "your-lie-in-april",
+        "title": "Your Lie in April",
+        "poster": "/images/reviews/your-lie-in-april/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-01",
+        "finish": "2026-04-02"
+      },
+      {
+        "slug": "re-life",
+        "title": "ReLIFE",
+        "poster": "/images/reviews/re-life/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Drama",
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 2,
+        "start": "2026-04-04",
+        "finish": "2026-04-05"
+      },
+      {
+        "slug": "the-angel-next-door-spoils-me-rotten",
+        "title": "The Angel Next Door Spoils Me Rotten",
+        "poster": "/images/reviews/the-angel-next-door-spoils-me-rotten/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Liked it",
+        "impact": "Forgettable",
+        "rating": 7,
+        "status": "Dropped",
+        "pieces": 1,
+        "start": "2026-04-05",
+        "finish": "2026-04-06"
+      },
+      {
+        "slug": "the-tunnel-to-summer-the-exit-of-goodbyes",
+        "title": "The Tunnel to Summer, the Exit of Goodbyes",
+        "poster": "/images/reviews/the-tunnel-to-summer-the-exit-of-goodbyes/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Drama",
+          "Romance",
+          "Mystery"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Liked it",
+        "impact": "Fleeting",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-07",
+        "finish": "2026-04-07"
+      },
+      {
+        "slug": "my-teen-romantic-comedy-snafu",
+        "title": "My Teen Romantic Comedy SNAFU",
+        "poster": "/images/reviews/my-teen-romantic-comedy-snafu/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Drama",
+          "Comedy"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 3,
+        "start": "2026-04-09",
+        "finish": "2026-04-10"
+      },
+      {
+        "slug": "i-want-to-eat-your-pancreas",
+        "title": "I Want to Eat Your Pancreas",
+        "poster": "/images/reviews/i-want-to-eat-your-pancreas/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Romance",
+          "Drama"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-12",
+        "finish": "2026-04-12"
+      },
+      {
+        "slug": "ruri-rocks",
+        "title": "Ruri Rocks",
+        "poster": "/images/reviews/ruri-rocks/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-08",
+        "finish": "2026-04-12"
+      },
+      {
+        "slug": "shikimori-s-not-just-a-cutie",
+        "title": "Shikimori's Not Just a Cutie",
+        "poster": "/images/reviews/shikimori-s-not-just-a-cutie/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Liked it",
+        "impact": "Fleeting",
+        "rating": 7,
+        "status": "Canceled",
+        "pieces": 1,
+        "start": "2026-04-13",
+        "finish": "2026-04-15"
+      },
+      {
+        "slug": "the-tatami-galaxy",
+        "title": "The Tatami Galaxy",
+        "poster": "/images/reviews/the-tatami-galaxy/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Drama",
+          "Mystery",
+          "Romance"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-18",
+        "finish": "2026-04-19"
+      },
+      {
+        "slug": "chainsaw-man",
+        "title": "Chainsaw Man",
+        "poster": "/images/reviews/chainsaw-man/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series",
+          "Movie"
+        ],
+        "genres": [
+          "Action",
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 9,
+        "status": "Watching",
+        "pieces": 1,
+        "start": "2026-04-22",
+        "finish": "2026-04-22"
+      },
+      {
+        "slug": "journal-with-witch",
+        "title": "Journal with Witch",
+        "poster": "/images/reviews/journal-with-witch/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Drama",
+          "Slice of Life"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-21",
+        "finish": "2026-04-23"
+      },
+      {
+        "slug": "orb-on-the-movements-of-the-earth",
+        "title": "Orb: On The Movements of the Earth",
+        "poster": "/images/reviews/orb-on-the-movements-of-the-earth/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Liked it",
+        "impact": "Memorable",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-26",
+        "finish": "2026-05-03"
+      },
+      {
+        "slug": "a-silent-voice-the-movie",
+        "title": "A Silent Voice: The Movie",
+        "poster": "/images/reviews/a-silent-voice-the-movie/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-05-05",
+        "finish": "2026-05-05"
+      },
+      {
+        "slug": "wotakoi-love-is-hard-for-otaku",
+        "title": "Wotakoi: Love is Hard for Otaku",
+        "poster": "/images/reviews/wotakoi-love-is-hard-for-otaku/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 7,
+        "status": "Canceled",
+        "pieces": 1,
+        "start": "2026-05-04",
+        "finish": "2026-05-06"
+      },
+      {
+        "slug": "project-hail-mary",
+        "title": "Project Hail Mary",
+        "poster": "/images/reviews/project-hail-mary/poster.webp",
+        "medium": "Live Action",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Sci-Fi",
+          "Comedy",
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-05-17",
+        "finish": "2026-05-17"
+      },
+      {
+        "slug": "5-centimeters-per-second",
+        "title": "5 Centimeters per Second",
+        "poster": "/images/reviews/5-centimeters-per-second/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Meh",
+        "impact": "Forgettable",
+        "rating": 7,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-05-24",
+        "finish": "2026-05-24"
+      },
+      {
+        "slug": "kaguya-sama-love-is-war",
+        "title": "Kaguya-sama: Love Is War",
+        "poster": "/images/reviews/kaguya-sama-love-is-war/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series",
+          "Movie"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 10,
+        "status": "Waiting",
+        "pieces": 4,
+        "start": "2026-05-08",
+        "finish": "2026-05-29"
+      },
+      {
+        "slug": "scarlet",
+        "title": "Scarlet",
+        "poster": "/images/reviews/scarlet/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Drama",
+          "Action",
+          "Fantasy"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Liked it",
+        "impact": "Forgettable",
+        "rating": 6,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-05-29",
+        "finish": "2026-05-29"
+      },
+      {
+        "slug": "there-s-no-freaking-way-i-ll-be-your-lover-unless",
+        "title": "There's No Freaking Way I'll Be Your Lover! Unless...",
+        "poster": "/images/reviews/there-s-no-freaking-way-i-ll-be-your-lover-unless/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Drama",
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Slop-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 8,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-06-02",
+        "finish": "2026-06-03"
+      },
+      {
+        "slug": "365-days-to-the-wedding",
+        "title": "365 Days to the Wedding",
+        "poster": "/images/reviews/365-days-to-the-wedding/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Drama",
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-06-04",
+        "finish": "2026-06-04"
+      },
+      {
+        "slug": "umamusume-beginning-of-a-new-era",
+        "title": "Umamusume: Beginning of a New Era",
+        "poster": "/images/reviews/umamusume-beginning-of-a-new-era/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Fleeting",
+        "rating": 7,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-06-06",
+        "finish": "2026-06-06"
+      },
+      {
+        "slug": "the-klutzy-class-monitor-and-the-girl-with-the-short-skirt",
+        "title": "The Klutzy Class Monitor and the Girl with the Short Skirt",
+        "poster": "/images/reviews/the-klutzy-class-monitor-and-the-girl-with-the-short-skirt/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-07",
+        "finish": "2026-06-23"
+      },
+      {
+        "slug": "i-made-friends-with-the-second-prettiest-girl-in-my-class",
+        "title": "I Made Friends with the Second Prettiest Girl in My Class",
+        "poster": "/images/reviews/i-made-friends-with-the-second-prettiest-girl-in-my-class/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Fleeting",
+        "rating": 7,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-08",
+        "finish": "2026-06-25"
+      },
+      {
+        "slug": "i-want-to-end-this-love-game",
+        "title": "I Want to End This Love Game",
+        "poster": "/images/reviews/i-want-to-end-this-love-game/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Slop",
+        "enjoyment": "Liked it",
+        "impact": "Fleeting",
+        "rating": 6,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-15",
+        "finish": "2026-07-01"
+      },
+      {
+        "slug": "marriage-toxin",
+        "title": "Marriage Toxin",
+        "poster": "/images/reviews/marriage-toxin/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Action",
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Gem-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-15",
+        "finish": "2026-07-01"
+      },
+      {
+        "slug": "the-quintessential-quintuplets",
+        "title": "The Quintessential Quintuplets",
+        "poster": "/images/reviews/the-quintessential-quintuplets/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series",
+          "Movie"
+        ],
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 3,
+        "start": "2026-06-29",
+        "finish": "2026-07-01"
+      },
+      {
+        "slug": "tsuki-ga-kirei",
+        "title": "Tsuki ga kirei",
+        "poster": "/images/reviews/tsuki-ga-kirei/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Drama"
+        ],
+        "quality": "Mid-Slop",
+        "enjoyment": "Meh",
+        "impact": "Forgettable",
+        "rating": 5,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-07-02",
+        "finish": "2026-07-03"
+      },
+      {
+        "slug": "mono",
+        "title": "mono",
+        "poster": "/images/reviews/mono/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Fleeting",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-07-06",
+        "finish": "2026-07-07"
+      },
+      {
+        "slug": "86-eighty-six",
+        "title": "86: Eighty Six",
+        "poster": "/images/reviews/86-eighty-six/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Action",
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-07-03",
+        "finish": "2026-07-10"
+      },
+      {
+        "slug": "the-100-girlfriends-who-really-really-really-really-really-love-you",
+        "title": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
+        "poster": "/images/reviews/the-100-girlfriends-who-really-really-really-really-really-love-you/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "quality": "Slop-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 8,
+        "status": "Dropped",
+        "pieces": 2,
+        "start": "2026-07-11",
+        "finish": "2026-07-13"
+      },
+      {
+        "slug": "skip-and-loafer",
+        "title": "Skip and Loafer",
+        "poster": "/images/reviews/skip-and-loafer/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Liked it",
+        "impact": "Fleeting",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-07-12",
+        "finish": "2026-07-14"
+      },
+      {
+        "slug": "anohana-the-flower-we-saw-that-day",
+        "title": "anohana: The Flower We Saw That Day",
+        "poster": "/images/reviews/anohana-the-flower-we-saw-that-day/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series",
+          "Movie"
+        ],
+        "genres": [
+          "Drama",
+          "Comedy",
+          "Romance"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 2,
+        "start": "2026-07-17",
+        "finish": "2026-07-18"
+      },
+      {
+        "slug": "mayonaka-heart-tune",
+        "title": "Mayonaka Heart Tune",
+        "poster": "/images/reviews/mayonaka-heart-tune/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy",
+          "Romance"
+        ],
+        "quality": "Mid-Slop",
+        "enjoyment": "Mixed",
+        "impact": "Forgettable",
+        "rating": 6,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-07-25",
+        "finish": "2026-07-26"
+      },
+      {
+        "slug": "spider-man-brand-new-day",
+        "title": "Spider-Man: Brand New Day",
+        "poster": "/images/reviews/spider-man-brand-new-day/poster.webp",
+        "medium": "Live Action",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Liked it",
+        "impact": "Memorable",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-08-04",
+        "finish": "2026-08-04"
+      },
+      {
+        "slug": "bloom-into-you",
+        "title": "Bloom Into You",
+        "poster": "/images/reviews/bloom-into-you/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Drama"
+        ],
+        "quality": "Gem-Slop",
+        "enjoyment": "Mixed",
+        "impact": "Forgettable",
+        "rating": 7,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-07-29",
+        "finish": "2026-08-06"
+      },
+      {
+        "slug": "plastic-memories",
+        "title": "Plastic Memories",
+        "poster": "/images/reviews/plastic-memories/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Sci-Fi",
+          "Action"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-08-08",
+        "finish": "2026-08-08"
+      },
+      {
+        "slug": "lycoris-recoil",
+        "title": "Lycoris Recoil",
+        "poster": "/images/reviews/lycoris-recoil/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Action",
+          "Drama",
+          "Slice of Life"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 9,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-08-10",
+        "finish": "2026-08-11"
+      },
+      {
+        "slug": "too-many-losing-heroines-light-novel",
+        "title": "Too Many Losing Heroines! (Light Novel)",
+        "poster": "/images/reviews/too-many-losing-heroines-light-novel/poster.webp",
+        "medium": "Light Novel",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy",
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Waiting",
+        "pieces": 1,
+        "start": "2026-07-13",
+        "finish": "2026-09-14"
+      },
+      {
+        "slug": "love-unseen-beneath-the-clear-night-sky",
+        "title": "Love Unseen Beneath the Clear Night Sky",
+        "poster": "/images/reviews/love-unseen-beneath-the-clear-night-sky/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Drama"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 7,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-07-09",
+        "finish": "2026-09-22"
+      },
+      {
+        "slug": "saekano-how-to-raise-a-boring-girlfriend",
+        "title": "Saekano: How to Raise a Boring Girlfriend",
+        "poster": "/images/reviews/saekano-how-to-raise-a-boring-girlfriend/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series",
+          "Movie"
+        ],
+        "genres": [
+          "Drama",
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Slop-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 3,
+        "start": "2026-09-15",
+        "finish": "2026-09-22"
+      },
+      {
+        "slug": "hope-you-re-happy-lemon",
+        "title": "Hope You're Happy, Lemon",
+        "poster": "/images/reviews/hope-you-re-happy-lemon/poster.webp",
+        "medium": "Manga",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Gem-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Fleeting",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-09-25",
+        "finish": "2026-10-01"
+      },
+      {
+        "slug": "lanterns",
+        "title": "Lanterns",
+        "poster": "/images/reviews/lanterns/poster.webp",
+        "medium": "Live Action",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Action",
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Liked it",
+        "impact": "Memorable",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-10-04",
+        "finish": "2026-10-05"
+      },
+      {
+        "slug": "you-and-i-are-polar-opposites",
+        "title": "You and I Are Polar Opposites",
+        "poster": "/images/reviews/you-and-i-are-polar-opposites/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Fleeting",
+        "rating": 9,
+        "status": "Waiting",
+        "pieces": 2,
+        "start": "2026-02-14",
+        "finish": "2026-10-22"
+      },
+      {
+        "slug": "look-back-live-action",
+        "title": "Look Back (Live Action)",
+        "poster": "/images/reviews/look-back-live-action/poster.webp",
+        "medium": "Live Action",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Drama"
+        ],
+        "quality": "Gem-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-11-17",
+        "finish": "2026-11-17"
+      },
+      {
+        "slug": "dune-part-one",
+        "title": "Dune: Part One",
+        "poster": "/images/reviews/dune-part-one/poster.webp",
+        "medium": "Live Action",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Sci-Fi",
+          "Action",
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Liked it",
+        "impact": "Memorable",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-12-15",
+        "finish": "2026-12-16"
+      },
+      {
+        "slug": "avengers-doomsday",
+        "title": "Avengers: Doomsday",
+        "poster": "/images/reviews/avengers-doomsday/poster.webp",
+        "medium": "Live Action",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Action",
+          "Sci-Fi"
+        ],
+        "quality": "Slop-Mid",
+        "enjoyment": "Didn't like it",
+        "impact": "Memorable",
+        "rating": 4,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-12-17",
+        "finish": "2026-12-17"
+      },
+      {
+        "slug": "dune-part-two",
+        "title": "Dune: Part Two",
+        "poster": "/images/reviews/dune-part-two/poster.webp",
+        "medium": "Live Action",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Sci-Fi",
+          "Action",
+          "Drama"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 10,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-12-16",
+        "finish": "2026-12-17"
+      },
+      {
+        "slug": "ray-gunn",
+        "title": "Ray Gunn",
+        "poster": "/images/reviews/ray-gunn/poster.webp",
+        "medium": "Animation",
+        "formats": [
+          "Movie"
+        ],
+        "genres": [
+          "Sci-Fi",
+          "Mystery",
+          "Action"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Liked it",
+        "impact": "Fleeting",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-12-22",
+        "finish": "2026-12-22"
+      },
+      {
+        "slug": "the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life",
+        "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+        "poster": "/images/reviews/the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Action",
+          "Fantasy",
+          "Comedy"
+        ],
+        "quality": "Slop-Mid",
+        "enjoyment": "Loved it",
+        "impact": "Fleeting",
+        "rating": 7,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-11-24",
+        "finish": "2026-12-24"
+      },
+      {
+        "slug": "the-ramparts-of-ice",
+        "title": "The Ramparts of Ice",
+        "poster": "/images/reviews/the-ramparts-of-ice/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Drama",
+          "Romance",
+          "Fantasy"
+        ],
+        "quality": "Gem-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Memorable",
+        "rating": 9,
+        "status": "Waiting",
+        "pieces": 2,
+        "start": "2026-08-20",
+        "finish": "2026-12-25"
+      },
+      {
+        "slug": "even-the-student-council-has-its-holes",
+        "title": "Even the Student Council Has Its Holes!",
+        "poster": "/images/reviews/even-the-student-council-has-its-holes/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy",
+          "Slice of Life"
+        ],
+        "quality": "Slop-Gem",
+        "enjoyment": "Loved it",
+        "impact": "Lingering",
+        "rating": 9,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-10-10",
+        "finish": "2026-12-27"
+      },
+      {
+        "slug": "botan-kamiina-fully-blossoms-when-drunk",
+        "title": "Botan Kamiina Fully Blossoms When Drunk",
+        "poster": "/images/reviews/botan-kamiina-fully-blossoms-when-drunk/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Romance",
+          "Comedy",
+          "Slice of Life"
+        ],
+        "quality": "Mid-Gem",
+        "enjoyment": "Liked it",
+        "impact": "Fleeting",
+        "rating": 8,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-04-16",
+        "finish": "2026-12-29"
+      },
+      {
+        "slug": "witch-watch",
+        "title": "Witch Watch",
+        "poster": "/images/reviews/witch-watch/poster.webp",
+        "medium": "Anime",
+        "formats": [
+          "Series"
+        ],
+        "genres": [
+          "Comedy",
+          "Romance",
+          "Slice of Life"
+        ],
+        "quality": "Mid-Mid",
+        "enjoyment": "Mixed",
+        "impact": "Lingering",
+        "rating": 7,
+        "status": "Finished",
+        "pieces": 1,
+        "start": "2026-12-27",
+        "finish": "2026-12-30"
+      }
+    ],
+    "ongoing": [],
+    "dropped": [
+      {
+        "slug": "the-100-girlfriends-who-really-really-really-really-really-love-you",
+        "title": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
+        "part": "Season 3",
+        "lastWatched": "2026-07-27"
+      },
+      {
+        "slug": "the-angel-next-door-spoils-me-rotten",
+        "title": "The Angel Next Door Spoils Me Rotten",
+        "part": "Season 2",
+        "lastWatched": "2026-05-30"
+      }
+    ],
+    "rewatches": [
+      {
+        "slug": "look-back",
+        "title": "Look Back",
+        "finish": "2026-03-14"
+      },
+      {
+        "slug": "your-name",
+        "title": "Your Name",
+        "finish": "2026-05-09"
+      },
+      {
+        "slug": "rascal-does-not-dream-of-bunny-girl-senpai",
+        "title": "Rascal Does Not Dream Of Bunny Girl Senpai",
+        "part": "Season 1",
+        "finish": "2026-06-05"
+      },
+      {
+        "slug": "bocchi-the-rock",
+        "title": "BOCCHI THE ROCK!",
+        "finish": "2026-06-06"
+      },
+      {
+        "slug": "rascal-does-not-dream-of-bunny-girl-senpai",
+        "title": "Rascal Does Not Dream Of Bunny Girl Senpai",
+        "part": "Dreaming Girl",
+        "finish": "2026-06-18"
+      },
+      {
+        "slug": "rascal-does-not-dream-of-bunny-girl-senpai",
+        "title": "Rascal Does Not Dream Of Bunny Girl Senpai",
+        "part": "Sister Venturing Out",
+        "finish": "2026-06-18"
+      },
+      {
+        "slug": "makeine-too-many-losing-heroines",
+        "title": "Makeine: Too Many Losing Heroines!",
+        "finish": "2026-06-27"
+      },
+      {
+        "slug": "my-dress-up-darling",
+        "title": "My Dress-Up Darling",
+        "part": "Season 2",
+        "finish": "2026-08-17"
+      },
+      {
+        "slug": "cosmic-princess-kaguya",
+        "title": "Cosmic Princess Kaguya!",
+        "finish": "2026-12-26"
+      }
+    ],
+    "hours": 402,
+    "episodes": 898,
+    "movies": 24,
+    "clock": [
+      222,
+      106,
+      42,
+      0,
+      0,
+      0,
+      83,
+      218,
+      359,
+      569,
+      1238,
+      990,
+      943,
+      1179,
+      1446,
+      2101,
+      2032,
+      2223,
+      2302,
+      2194,
+      1935,
+      2011,
+      892,
+      438
+    ],
+    "days": {
+      "2026-01-05": 143,
+      "2026-01-06": 143,
+      "2026-01-07": 24,
+      "2026-01-12": 0,
+      "2026-01-13": 49,
+      "2026-01-14": 69,
+      "2026-01-15": 67,
+      "2026-01-16": 92,
+      "2026-01-17": 24,
+      "2026-01-19": 48,
+      "2026-01-20": 23,
+      "2026-01-24": 24,
+      "2026-01-31": 24,
+      "2026-02-04": 153,
+      "2026-02-05": 133,
+      "2026-02-06": 217,
+      "2026-02-07": 91,
+      "2026-02-10": 161,
+      "2026-02-11": 207,
+      "2026-02-12": 67,
+      "2026-02-13": 93,
+      "2026-02-14": 144,
+      "2026-02-15": 72,
+      "2026-02-16": 105,
+      "2026-02-17": 156,
+      "2026-02-20": 46,
+      "2026-02-21": 89,
+      "2026-02-22": 118,
+      "2026-02-23": 24,
+      "2026-02-28": 24,
+      "2026-03-01": 24,
+      "2026-03-05": 66,
+      "2026-03-06": 64,
+      "2026-03-07": 159,
+      "2026-03-08": 195,
+      "2026-03-10": 98,
+      "2026-03-12": 48,
+      "2026-03-13": 234,
+      "2026-03-14": 184,
+      "2026-03-15": 163,
+      "2026-03-16": 276,
+      "2026-03-17": 88,
+      "2026-03-18": 316,
+      "2026-03-19": 385,
+      "2026-03-20": 259,
+      "2026-03-21": 175,
+      "2026-03-22": 17,
+      "2026-03-23": 10,
+      "2026-03-24": 23,
+      "2026-03-28": 166,
+      "2026-03-29": 144,
+      "2026-03-30": 115,
+      "2026-04-01": 376,
+      "2026-04-02": 88,
+      "2026-04-04": 108,
+      "2026-04-05": 364,
+      "2026-04-06": 203,
+      "2026-04-07": 107,
+      "2026-04-08": 114,
+      "2026-04-09": 503,
+      "2026-04-10": 467,
+      "2026-04-11": 68,
+      "2026-04-12": 224,
+      "2026-04-13": 111,
+      "2026-04-14": 118,
+      "2026-04-15": 206,
+      "2026-04-16": 24,
+      "2026-04-18": 109,
+      "2026-04-19": 197,
+      "2026-04-21": 153,
+      "2026-04-22": 304,
+      "2026-04-23": 24,
+      "2026-04-24": 24,
+      "2026-04-25": 24,
+      "2026-04-26": 75,
+      "2026-04-27": 67,
+      "2026-04-28": 24,
+      "2026-04-29": 141,
+      "2026-04-30": 24,
+      "2026-05-01": 142,
+      "2026-05-02": 115,
+      "2026-05-03": 156,
+      "2026-05-04": 46,
+      "2026-05-05": 158,
+      "2026-05-06": 272,
+      "2026-05-07": 0,
+      "2026-05-08": 43,
+      "2026-05-09": 161,
+      "2026-05-10": 0,
+      "2026-05-11": 2,
+      "2026-05-12": 24,
+      "2026-05-13": 279,
+      "2026-05-14": 50,
+      "2026-05-15": 114,
+      "2026-05-16": 144,
+      "2026-05-17": 162,
+      "2026-05-18": 103,
+      "2026-05-19": 24,
+      "2026-05-20": 47,
+      "2026-05-21": 46,
+      "2026-05-23": 24,
+      "2026-05-24": 135,
+      "2026-05-25": 24,
+      "2026-05-26": 47,
+      "2026-05-27": 170,
+      "2026-05-28": 75,
+      "2026-05-29": 103,
+      "2026-05-30": 47,
+      "2026-06-01": 200,
+      "2026-06-02": 292,
+      "2026-06-03": 183,
+      "2026-06-04": 261,
+      "2026-06-05": 176,
+      "2026-06-06": 424,
+      "2026-06-09": 24,
+      "2026-06-10": 70,
+      "2026-06-13": 24,
+      "2026-06-16": 24,
+      "2026-06-17": 71,
+      "2026-06-18": 160,
+      "2026-06-23": 24,
+      "2026-06-24": 23,
+      "2026-06-25": 47,
+      "2026-06-26": 206,
+      "2026-06-27": 96,
+      "2026-06-29": 204,
+      "2026-06-30": 355,
+      "2026-07-01": 183,
+      "2026-07-02": 107,
+      "2026-07-03": 348,
+      "2026-07-04": 96,
+      "2026-07-06": 48,
+      "2026-07-07": 320,
+      "2026-07-08": 97,
+      "2026-07-09": 76,
+      "2026-07-10": 124,
+      "2026-07-11": 280,
+      "2026-07-12": 219,
+      "2026-07-13": 261,
+      "2026-07-14": 166,
+      "2026-07-17": 256,
+      "2026-07-18": 143,
+      "2026-07-20": 48,
+      "2026-07-21": 49,
+      "2026-07-25": 67,
+      "2026-07-26": 206,
+      "2026-07-27": 52,
+      "2026-07-28": 26,
+      "2026-07-29": 24,
+      "2026-07-30": 47,
+      "2026-07-31": 24,
+      "2026-08-01": 71,
+      "2026-08-02": 24,
+      "2026-08-03": 72,
+      "2026-08-04": 199,
+      "2026-08-05": 24,
+      "2026-08-06": 24,
+      "2026-08-08": 311,
+      "2026-08-09": 72,
+      "2026-08-10": 203,
+      "2026-08-11": 114,
+      "2026-08-12": 160,
+      "2026-08-14": 30,
+      "2026-08-15": 24,
+      "2026-08-16": 44,
+      "2026-08-17": 45,
+      "2026-08-18": 11,
+      "2026-08-20": 103,
+      "2026-08-21": 20,
+      "2026-08-22": 98,
+      "2026-08-23": 0,
+      "2026-08-24": 5,
+      "2026-08-25": 23,
+      "2026-09-01": 10,
+      "2026-09-08": 10,
+      "2026-09-11": 5,
+      "2026-09-12": 1,
+      "2026-09-15": 90,
+      "2026-09-16": 132,
+      "2026-09-17": 43,
+      "2026-09-18": 50,
+      "2026-09-19": 47,
+      "2026-09-21": 215,
+      "2026-09-22": 210,
+      "2026-09-23": 24,
+      "2026-10-03": 29,
+      "2026-10-04": 368,
+      "2026-10-05": 55,
+      "2026-10-10": 48,
+      "2026-10-13": 47,
+      "2026-10-15": 72,
+      "2026-10-16": 26,
+      "2026-10-19": 5,
+      "2026-10-20": 0,
+      "2026-10-22": 5,
+      "2026-10-23": 26,
+      "2026-10-25": 24,
+      "2026-10-30": 0,
+      "2026-11-01": 48,
+      "2026-11-08": 48,
+      "2026-11-16": 48,
+      "2026-11-23": 49,
+      "2026-11-24": 132,
+      "2026-11-25": 46,
+      "2026-11-30": 25,
+      "2026-12-04": 50,
+      "2026-12-12": 11,
+      "2026-12-13": 10,
+      "2026-12-16": 183,
+      "2026-12-17": 238,
+      "2026-12-18": 23,
+      "2026-12-19": 24,
+      "2026-12-20": 24,
+      "2026-12-22": 120,
+      "2026-12-24": 24,
+      "2026-12-25": 24,
+      "2026-12-26": 142,
+      "2026-12-27": 48,
+      "2026-12-28": 122,
+      "2026-12-29": 291,
+      "2026-12-30": 216,
+      "2026-12-31": 4
+    },
+    "months": [
+      {
+        "month": 1,
+        "minutes": 730,
+        "episodes": 17,
+        "top": {
+          "slug": "the-fragrant-flower-blooms-with-dignity",
+          "title": "The Fragrant Flower Blooms with Dignity",
+          "minutes": 310
+        }
+      },
+      {
+        "month": 2,
+        "minutes": 1900,
+        "episodes": 76,
+        "top": {
+          "slug": "horimiya",
+          "title": "Horimiya",
+          "minutes": 569
+        }
+      },
+      {
+        "month": 3,
+        "minutes": 3211,
+        "episodes": 104,
+        "top": {
+          "slug": "umamusume-cinderella-gray",
+          "title": "Umamusume: Cinderella Gray",
+          "minutes": 523
+        }
+      },
+      {
+        "month": 4,
+        "minutes": 4246,
+        "episodes": 171,
+        "top": {
+          "slug": "my-teen-romantic-comedy-snafu",
+          "title": "My Teen Romantic Comedy SNAFU",
+          "minutes": 901
+        }
+      },
+      {
+        "month": 5,
+        "minutes": 2710,
+        "episodes": 92,
+        "top": {
+          "slug": "kaguya-sama-love-is-war",
+          "title": "Kaguya-sama: Love Is War",
+          "minutes": 1008
+        }
+      },
+      {
+        "month": 6,
+        "minutes": 2866,
+        "episodes": 133,
+        "top": {
+          "slug": "the-quintessential-quintuplets",
+          "title": "The Quintessential Quintuplets",
+          "minutes": 560
+        }
+      },
+      {
+        "month": 7,
+        "minutes": 3269,
+        "episodes": 128,
+        "top": {
+          "slug": "the-100-girlfriends-who-really-really-really-really-really-love-you",
+          "title": "The 100 Girlfriends Who Really, Really, Really, Really, Really Love You",
+          "minutes": 655
+        }
+      },
+      {
+        "month": 8,
+        "minutes": 1675,
+        "episodes": 73,
+        "top": {
+          "slug": "plastic-memories",
+          "title": "Plastic Memories",
+          "minutes": 311
+        }
+      },
+      {
+        "month": 9,
+        "minutes": 835,
+        "episodes": 31,
+        "top": {
+          "slug": "saekano-how-to-raise-a-boring-girlfriend",
+          "title": "Saekano: How to Raise a Boring Girlfriend",
+          "minutes": 687
+        }
+      },
+      {
+        "month": 10,
+        "minutes": 706,
+        "episodes": 21,
+        "top": {
+          "slug": "lanterns",
+          "title": "Lanterns",
+          "minutes": 423
+        }
+      },
+      {
+        "month": 11,
+        "minutes": 396,
+        "episodes": 17,
+        "top": {
+          "slug": "the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-life",
+          "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+          "minutes": 179
+        }
+      },
+      {
+        "month": 12,
+        "minutes": 1553,
+        "episodes": 35,
+        "top": {
+          "slug": "witch-watch",
+          "title": "Witch Watch",
+          "minutes": 608
+        }
+      }
+    ],
+    "longestBinge": {
+      "day": "2026-04-10",
+      "title": "My Teen Romantic Comedy SNAFU",
+      "slug": "my-teen-romantic-comedy-snafu",
+      "episodes": 21
+    },
+    "first": {
+      "day": "2026-01-05",
+      "title": "The Fragrant Flower Blooms with Dignity",
+      "slug": "the-fragrant-flower-blooms-with-dignity"
+    },
+    "last": {
+      "day": "2026-12-30",
+      "title": "Witch Watch",
+      "slug": "witch-watch"
+    },
+    "unreviewed": []
+  },
+  "writing": {
+    "words": 66351,
+    "reviewWords": 62267,
+    "postWords": 4084,
+    "reviews": 70,
+    "posts": [
+      {
+        "slug": "my-playlists-2026",
+        "title": "My Playlists 2026",
+        "pubDate": "2026-05-29",
+        "words": 597
+      },
+      {
+        "slug": "why-i-write-reviews",
+        "title": "Why I Write Reviews",
+        "pubDate": "2026-05-30",
+        "words": 1156
+      },
+      {
+        "slug": "how-i-review-media",
+        "title": "How I Review Media",
+        "pubDate": "2026-08-02",
+        "words": 2331
+      }
+    ],
+    "longestReview": {
+      "slug": "my-teen-romantic-comedy-snafu",
+      "title": "My Teen Romantic Comedy SNAFU",
+      "words": 3763
+    },
+    "topReviews": [
+      {
+        "slug": "my-teen-romantic-comedy-snafu",
+        "title": "My Teen Romantic Comedy SNAFU",
+        "words": 3763
+      },
+      {
+        "slug": "kaguya-sama-love-is-war",
+        "title": "Kaguya-sama: Love Is War",
+        "words": 2440
+      },
+      {
+        "slug": "saekano-how-to-raise-a-boring-girlfriend",
+        "title": "Saekano: How to Raise a Boring Girlfriend",
+        "words": 2219
+      },
+      {
+        "slug": "86-eighty-six",
+        "title": "86: Eighty Six",
+        "words": 2012
+      },
+      {
+        "slug": "the-tatami-galaxy",
+        "title": "The Tatami Galaxy",
+        "words": 2001
+      }
+    ]
+  },
+  "code": {
+    "contributions": 298,
+    "days": {
+      "2026-01-02": 7,
+      "2026-01-03": 5,
+      "2026-03-29": 8,
+      "2026-03-30": 2,
+      "2026-03-31": 3,
+      "2026-04-01": 1,
+      "2026-04-03": 4,
+      "2026-05-19": 9,
+      "2026-05-20": 5,
+      "2026-05-30": 20,
+      "2026-06-01": 3,
+      "2026-06-02": 13,
+      "2026-06-03": 2,
+      "2026-06-04": 9,
+      "2026-06-05": 7,
+      "2026-06-09": 7,
+      "2026-06-10": 9,
+      "2026-06-11": 1,
+      "2026-06-12": 4,
+      "2026-06-14": 3,
+      "2026-06-30": 7,
+      "2026-07-02": 1,
+      "2026-07-03": 1,
+      "2026-07-21": 3,
+      "2026-07-23": 9,
+      "2026-08-02": 4,
+      "2026-08-06": 2,
+      "2026-08-12": 6,
+      "2026-08-14": 11,
+      "2026-08-15": 2,
+      "2026-08-18": 6,
+      "2026-08-20": 3,
+      "2026-08-21": 1,
+      "2026-09-01": 2,
+      "2026-09-07": 2,
+      "2026-09-10": 1,
+      "2026-09-15": 5,
+      "2026-09-16": 3,
+      "2026-09-22": 2,
+      "2026-09-29": 12,
+      "2026-09-30": 1,
+      "2026-10-01": 5,
+      "2026-10-04": 2,
+      "2026-10-05": 3,
+      "2026-10-12": 1,
+      "2026-10-13": 4,
+      "2026-10-29": 2,
+      "2026-10-31": 5,
+      "2026-11-01": 2,
+      "2026-11-02": 14,
+      "2026-11-03": 2,
+      "2026-11-05": 5,
+      "2026-11-11": 2,
+      "2026-11-12": 5,
+      "2026-11-16": 10,
+      "2026-11-17": 2,
+      "2026-11-25": 2,
+      "2026-11-30": 9,
+      "2026-12-07": 8,
+      "2026-12-18": 3,
+      "2026-12-20": 3,
+      "2026-12-23": 2
+    },
+    "repos": [
+      {
+        "repo": "velolib/radial",
+        "commits": 126
+      },
+      {
+        "repo": "velolib/velolib.dev",
+        "commits": 44
+      },
+      {
+        "repo": "ppitsz/ppitsz-next",
+        "commits": 33
+      },
+      {
+        "repo": "velolib/vinth",
+        "commits": 17
+      },
+      {
+        "repo": "ppitsz/ppitshenzhen20262027",
+        "commits": 15
+      },
+      {
+        "repo": "velolib/playfront",
+        "commits": 9
+      },
+      {
+        "repo": "velolib/8sched",
+        "commits": 4
+      },
+      {
+        "repo": "velolib/velolib",
+        "commits": 1
+      },
+      {
+        "repo": "velolib/ecoimpact",
+        "commits": 1
+      },
+      {
+        "repo": "velolib/valolab",
+        "commits": 1
+      }
+    ]
+  },
+  "projects": [
+    {
+      "slug": "radial",
+      "commits": 126,
+      "downloads": 3648
+    },
+    {
+      "slug": "playfront",
+      "commits": 9,
+      "downloads": 90
+    },
+    {
+      "slug": "vinth",
+      "commits": 17
+    },
+    {
+      "slug": "ppitsz",
+      "commits": 48
+    },
+    {
+      "slug": "velolib-dev",
+      "commits": 44
+    },
+    {
+      "slug": "frieren-ai",
+      "commits": 13
+    }
+  ],
+  "music": {
+    "through": "2026-12-23",
+    "minutes": 59539,
+    "plays": 16011,
+    "topArtists": [
+      {
+        "name": "結束バンド",
+        "minutes": 5926,
+        "plays": 1527
+      },
+      {
+        "name": "ZUTOMAYO",
+        "minutes": 2698,
+        "plays": 732
+      },
+      {
+        "name": "アーリャ（CV：上坂すみれ）",
+        "minutes": 1959,
+        "plays": 565
+      },
+      {
+        "name": "ASIAN KUNG-FU GENERATION",
+        "minutes": 1892,
+        "plays": 453
+      },
+      {
+        "name": "八奈見杏菜（CV: 遠野ひかる）",
+        "minutes": 1565,
+        "plays": 382
+      },
+      {
+        "name": "Lyn",
+        "minutes": 1463,
+        "plays": 366
+      },
+      {
+        "name": "Fujii Kaze",
+        "minutes": 1248,
+        "plays": 314
+      },
+      {
+        "name": "Laufey",
+        "minutes": 1162,
+        "plays": 374
+      },
+      {
+        "name": "halca",
+        "minutes": 1112,
+        "plays": 273
+      },
+      {
+        "name": "TOMOO",
+        "minutes": 940,
+        "plays": 272
+      }
+    ],
+    "topTracks": [
+      {
+        "name": "LOVE 2000",
+        "artist": "八奈見杏菜（CV: 遠野ひかる）",
+        "uri": "spotify:track:3SgrOFXKKNcffg5jFvU5Cf",
+        "minutes": 1248,
+        "plays": 284
+      },
+      {
+        "name": "星座になれたら",
+        "artist": "結束バンド",
+        "uri": "spotify:track:1iNhNmEwrd2TP4XrV7pQBI",
+        "minutes": 866,
+        "plays": 210
+      },
+      {
+        "name": "カラカラ",
+        "artist": "結束バンド",
+        "uri": "spotify:track:1ofAXq6xfHjn6ZUxdsY3YW",
+        "minutes": 918,
+        "plays": 208
+      },
+      {
+        "name": "忘れてやらない",
+        "artist": "結束バンド",
+        "uri": "spotify:track:5ISHFvPLUqKz2JfDRtwnb2",
+        "minutes": 734,
+        "plays": 203
+      },
+      {
+        "name": "なにが悪い",
+        "artist": "結束バンド",
+        "uri": "spotify:track:2Ifn0MXm7x9ddBQPUabV9a",
+        "minutes": 750,
+        "plays": 201
+      },
+      {
+        "name": "Distortion!!",
+        "artist": "結束バンド",
+        "uri": "spotify:track:3l8rIBKJUDQFqQfKvcpQ1w",
+        "minutes": 683,
+        "plays": 199
+      },
+      {
+        "name": "転がる岩、君に朝が降る",
+        "artist": "結束バンド",
+        "uri": "spotify:track:6wH2RsJUO8oypx8c5PG0bP",
+        "minutes": 719,
+        "plays": 163
+      },
+      {
+        "name": "センチメンタルクライシス",
+        "artist": "halca",
+        "uri": "spotify:track:31fN64zoCHnWmFmPVmiVJT",
+        "minutes": 570,
+        "plays": 130
+      },
+      {
+        "name": "アオとキラメキ",
+        "artist": "スピラ・スピカ",
+        "uri": "spotify:track:4eZ6wXfhx6N9KgNUJEH2t2",
+        "minutes": 453,
+        "plays": 124
+      },
+      {
+        "name": "恋ノ行方",
+        "artist": "あかせあかり",
+        "uri": "spotify:track:1ognDP1UWqfcPaOvlzTCXx",
+        "minutes": 445,
+        "plays": 122
+      }
+    ],
+    "monthly": [
+      {
+        "month": 1,
+        "track": "なにが悪い",
+        "artist": "結束バンド",
+        "plays": 46
+      },
+      {
+        "month": 2,
+        "track": "約束",
+        "artist": "フレンズ",
+        "plays": 54
+      },
+      {
+        "month": 3,
+        "track": "LOVE 2000",
+        "artist": "八奈見杏菜（CV: 遠野ひかる）",
+        "plays": 77
+      },
+      {
+        "month": 4,
+        "track": "LOVE 2000",
+        "artist": "八奈見杏菜（CV: 遠野ひかる）",
+        "plays": 29
+      },
+      {
+        "month": 5,
+        "track": "センチメンタルクライシス",
+        "artist": "halca",
+        "plays": 39
+      },
+      {
+        "month": 6,
+        "track": "ムリムリ進化論",
+        "artist": "NANAOAKARI",
+        "plays": 51
+      },
+      {
+        "month": 7,
+        "track": "ウィークエンドロール",
+        "artist": "halca",
+        "plays": 53
+      },
+      {
+        "month": 8,
+        "track": "LOVE 2000",
+        "artist": "八奈見杏菜（CV: 遠野ひかる）",
+        "plays": 41
+      },
+      {
+        "month": 9,
+        "track": "猫じゃらし",
+        "artist": "7co",
+        "plays": 31
+      },
+      {
+        "month": 10,
+        "track": "明日も",
+        "artist": "小鞠知花（CV: 寺澤百花）",
+        "plays": 28
+      },
+      {
+        "month": 11,
+        "track": "ぴ",
+        "artist": "NANAOAKARI",
+        "plays": 65
+      },
+      {
+        "month": 12,
+        "track": "gray",
+        "artist": "sajou no hana",
+        "plays": 28
+      }
+    ],
+    "clock": [
+      404,
+      60,
+      59,
+      4,
+      58,
+      196,
+      204,
+      680,
+      2341,
+      4315,
+      4701,
+      5890,
+      4745,
+      3919,
+      4108,
+      3655,
+      3402,
+      3847,
+      3132,
+      3612,
+      4211,
+      2863,
+      1926,
+      1208
+    ]
+  },
+  "browsing": {
+    "browser": "Zen",
+    "since": "2026-01-11",
+    "visits": 74452,
+    "days": {
+      "2026-01-11": 60,
+      "2026-01-12": 76,
+      "2026-01-13": 267,
+      "2026-01-14": 51,
+      "2026-01-15": 77,
+      "2026-01-16": 126,
+      "2026-01-17": 152,
+      "2026-01-18": 213,
+      "2026-01-19": 331,
+      "2026-01-20": 208,
+      "2026-01-21": 96,
+      "2026-01-22": 148,
+      "2026-01-23": 259,
+      "2026-01-24": 58,
+      "2026-01-25": 143,
+      "2026-01-26": 249,
+      "2026-01-27": 89,
+      "2026-01-28": 269,
+      "2026-01-29": 172,
+      "2026-01-30": 284,
+      "2026-01-31": 45,
+      "2026-02-01": 207,
+      "2026-02-02": 212,
+      "2026-02-03": 255,
+      "2026-02-04": 138,
+      "2026-02-05": 410,
+      "2026-02-06": 97,
+      "2026-02-07": 157,
+      "2026-02-08": 51,
+      "2026-02-09": 158,
+      "2026-02-10": 149,
+      "2026-02-11": 54,
+      "2026-02-12": 126,
+      "2026-02-13": 258,
+      "2026-02-14": 196,
+      "2026-02-15": 129,
+      "2026-02-16": 66,
+      "2026-02-17": 125,
+      "2026-02-18": 179,
+      "2026-02-19": 81,
+      "2026-02-20": 170,
+      "2026-02-21": 57,
+      "2026-02-22": 89,
+      "2026-02-23": 116,
+      "2026-02-24": 84,
+      "2026-02-25": 461,
+      "2026-02-26": 279,
+      "2026-02-27": 209,
+      "2026-02-28": 108,
+      "2026-03-01": 182,
+      "2026-03-02": 158,
+      "2026-03-03": 193,
+      "2026-03-04": 491,
+      "2026-03-05": 401,
+      "2026-03-06": 163,
+      "2026-03-07": 294,
+      "2026-03-08": 508,
+      "2026-03-09": 46,
+      "2026-03-10": 214,
+      "2026-03-11": 187,
+      "2026-03-12": 139,
+      "2026-03-13": 112,
+      "2026-03-14": 152,
+      "2026-03-15": 166,
+      "2026-03-16": 92,
+      "2026-03-17": 101,
+      "2026-03-18": 297,
+      "2026-03-19": 129,
+      "2026-03-20": 94,
+      "2026-03-21": 49,
+      "2026-03-22": 147,
+      "2026-03-23": 46,
+      "2026-03-24": 66,
+      "2026-03-25": 53,
+      "2026-03-26": 125,
+      "2026-03-27": 156,
+      "2026-03-28": 189,
+      "2026-03-29": 359,
+      "2026-03-30": 115,
+      "2026-03-31": 99,
+      "2026-04-01": 86,
+      "2026-04-02": 162,
+      "2026-04-03": 237,
+      "2026-04-04": 76,
+      "2026-04-05": 111,
+      "2026-04-06": 122,
+      "2026-04-07": 134,
+      "2026-04-08": 293,
+      "2026-04-09": 79,
+      "2026-04-10": 116,
+      "2026-04-11": 135,
+      "2026-04-12": 168,
+      "2026-04-13": 177,
+      "2026-04-14": 89,
+      "2026-04-15": 218,
+      "2026-04-16": 156,
+      "2026-04-17": 166,
+      "2026-04-18": 129,
+      "2026-04-19": 123,
+      "2026-04-20": 38,
+      "2026-04-21": 136,
+      "2026-04-22": 36,
+      "2026-04-23": 55,
+      "2026-04-24": 106,
+      "2026-04-25": 109,
+      "2026-04-26": 210,
+      "2026-04-27": 385,
+      "2026-04-28": 362,
+      "2026-04-29": 162,
+      "2026-04-30": 199,
+      "2026-05-01": 156,
+      "2026-05-02": 58,
+      "2026-05-03": 139,
+      "2026-05-04": 127,
+      "2026-05-05": 139,
+      "2026-05-06": 293,
+      "2026-05-07": 148,
+      "2026-05-08": 1,
+      "2026-05-09": 115,
+      "2026-05-10": 357,
+      "2026-05-11": 275,
+      "2026-05-12": 329,
+      "2026-05-13": 480,
+      "2026-05-14": 229,
+      "2026-05-15": 115,
+      "2026-05-16": 71,
+      "2026-05-17": 151,
+      "2026-05-18": 240,
+      "2026-05-19": 775,
+      "2026-05-20": 160,
+      "2026-05-21": 120,
+      "2026-05-22": 424,
+      "2026-05-23": 366,
+      "2026-05-24": 207,
+      "2026-05-25": 390,
+      "2026-05-26": 377,
+      "2026-05-27": 116,
+      "2026-05-28": 182,
+      "2026-05-29": 280,
+      "2026-05-30": 641,
+      "2026-05-31": 321,
+      "2026-06-01": 271,
+      "2026-06-02": 447,
+      "2026-06-03": 322,
+      "2026-06-04": 230,
+      "2026-06-05": 739,
+      "2026-06-06": 129,
+      "2026-06-07": 149,
+      "2026-06-08": 233,
+      "2026-06-09": 394,
+      "2026-06-10": 187,
+      "2026-06-11": 236,
+      "2026-06-12": 133,
+      "2026-06-13": 385,
+      "2026-06-14": 683,
+      "2026-06-15": 97,
+      "2026-06-16": 58,
+      "2026-06-17": 181,
+      "2026-06-18": 96,
+      "2026-06-19": 257,
+      "2026-06-20": 357,
+      "2026-06-21": 297,
+      "2026-06-22": 240,
+      "2026-06-23": 320,
+      "2026-06-24": 247,
+      "2026-06-25": 179,
+      "2026-06-26": 206,
+      "2026-06-27": 281,
+      "2026-06-28": 556,
+      "2026-06-29": 381,
+      "2026-06-30": 408,
+      "2026-07-01": 345,
+      "2026-07-02": 418,
+      "2026-07-03": 384,
+      "2026-07-04": 319,
+      "2026-07-05": 213,
+      "2026-07-06": 239,
+      "2026-07-07": 151,
+      "2026-07-08": 429,
+      "2026-07-09": 545,
+      "2026-07-10": 362,
+      "2026-07-11": 185,
+      "2026-07-12": 228,
+      "2026-07-13": 405,
+      "2026-07-14": 372,
+      "2026-07-15": 179,
+      "2026-07-16": 234,
+      "2026-07-17": 187,
+      "2026-07-18": 166,
+      "2026-07-19": 199,
+      "2026-07-20": 292,
+      "2026-07-21": 325,
+      "2026-07-22": 97,
+      "2026-07-23": 444,
+      "2026-07-24": 529,
+      "2026-07-25": 226,
+      "2026-07-26": 60,
+      "2026-07-27": 173,
+      "2026-07-28": 238,
+      "2026-07-29": 104,
+      "2026-07-30": 364,
+      "2026-07-31": 301,
+      "2026-08-01": 307,
+      "2026-08-02": 221,
+      "2026-08-03": 40,
+      "2026-08-04": 165,
+      "2026-08-05": 211,
+      "2026-08-06": 242,
+      "2026-08-07": 212,
+      "2026-08-08": 341,
+      "2026-08-09": 486,
+      "2026-08-10": 183,
+      "2026-08-11": 242,
+      "2026-08-12": 605,
+      "2026-08-13": 301,
+      "2026-08-14": 208,
+      "2026-08-15": 67,
+      "2026-08-16": 77,
+      "2026-08-17": 90,
+      "2026-08-18": 341,
+      "2026-08-19": 322,
+      "2026-08-20": 178,
+      "2026-08-21": 191,
+      "2026-08-22": 196,
+      "2026-08-23": 390,
+      "2026-08-24": 362,
+      "2026-08-25": 21,
+      "2026-08-26": 239,
+      "2026-08-28": 97,
+      "2026-08-29": 203,
+      "2026-08-30": 172,
+      "2026-08-31": 98,
+      "2026-09-01": 179,
+      "2026-09-02": 7,
+      "2026-09-03": 752,
+      "2026-09-04": 220,
+      "2026-09-05": 225,
+      "2026-09-06": 202,
+      "2026-09-07": 197,
+      "2026-09-08": 102,
+      "2026-09-09": 140,
+      "2026-09-10": 162,
+      "2026-09-11": 152,
+      "2026-09-12": 198,
+      "2026-09-13": 160,
+      "2026-09-14": 425,
+      "2026-09-15": 284,
+      "2026-09-16": 188,
+      "2026-09-17": 79,
+      "2026-09-18": 159,
+      "2026-09-19": 259,
+      "2026-09-20": 74,
+      "2026-09-21": 183,
+      "2026-09-22": 102,
+      "2026-09-23": 129,
+      "2026-09-24": 261,
+      "2026-09-25": 82,
+      "2026-09-26": 246,
+      "2026-09-27": 156,
+      "2026-09-28": 289,
+      "2026-09-29": 121,
+      "2026-09-30": 124,
+      "2026-10-01": 165,
+      "2026-10-02": 421,
+      "2026-10-03": 237,
+      "2026-10-04": 178,
+      "2026-10-05": 350,
+      "2026-10-06": 198,
+      "2026-10-07": 175,
+      "2026-10-08": 136,
+      "2026-10-09": 212,
+      "2026-10-10": 474,
+      "2026-10-11": 72,
+      "2026-10-12": 159,
+      "2026-10-13": 294,
+      "2026-10-14": 156,
+      "2026-10-15": 186,
+      "2026-10-16": 166,
+      "2026-10-17": 70,
+      "2026-10-19": 68,
+      "2026-10-20": 395,
+      "2026-10-21": 101,
+      "2026-10-22": 63,
+      "2026-10-23": 392,
+      "2026-10-24": 105,
+      "2026-10-25": 196,
+      "2026-10-26": 125,
+      "2026-10-27": 144,
+      "2026-10-28": 129,
+      "2026-10-29": 243,
+      "2026-10-30": 398,
+      "2026-10-31": 626,
+      "2026-11-01": 512,
+      "2026-11-02": 317,
+      "2026-11-03": 235,
+      "2026-11-04": 216,
+      "2026-11-05": 83,
+      "2026-11-06": 299,
+      "2026-11-07": 257,
+      "2026-11-08": 299,
+      "2026-11-09": 182,
+      "2026-11-10": 178,
+      "2026-11-11": 253,
+      "2026-11-12": 334,
+      "2026-11-13": 127,
+      "2026-11-14": 215,
+      "2026-11-15": 74,
+      "2026-11-16": 811,
+      "2026-11-17": 107,
+      "2026-11-18": 135,
+      "2026-11-19": 146,
+      "2026-11-20": 194,
+      "2026-11-21": 120,
+      "2026-11-22": 119,
+      "2026-11-23": 230,
+      "2026-11-24": 211,
+      "2026-11-25": 266,
+      "2026-11-26": 186,
+      "2026-11-27": 154,
+      "2026-11-28": 19,
+      "2026-11-29": 1,
+      "2026-11-30": 515,
+      "2026-12-01": 198,
+      "2026-12-02": 141,
+      "2026-12-03": 447,
+      "2026-12-04": 139,
+      "2026-12-07": 396,
+      "2026-12-08": 152,
+      "2026-12-09": 155,
+      "2026-12-10": 102,
+      "2026-12-11": 99,
+      "2026-12-12": 99,
+      "2026-12-13": 199,
+      "2026-12-14": 116,
+      "2026-12-15": 67,
+      "2026-12-16": 61,
+      "2026-12-17": 29,
+      "2026-12-18": 130,
+      "2026-12-19": 154,
+      "2026-12-20": 43,
+      "2026-12-21": 59,
+      "2026-12-22": 112,
+      "2026-12-23": 427,
+      "2026-12-24": 261,
+      "2026-12-25": 254,
+      "2026-12-26": 97,
+      "2026-12-27": 202,
+      "2026-12-28": 256,
+      "2026-12-29": 265,
+      "2026-12-30": 272,
+      "2026-12-31": 140
+    },
+    "clock": [
+      587,
+      85,
+      12,
+      4,
+      29,
+      263,
+      307,
+      1664,
+      5006,
+      5374,
+      5414,
+      5556,
+      4649,
+      3689,
+      4051,
+      4271,
+      3712,
+      4136,
+      3692,
+      5206,
+      5155,
+      5375,
+      3915,
+      2300
+    ],
+    "sites": 1764,
+    "topSites": [
+      {
+        "host": "google.com",
+        "visits": 14568
+      },
+      {
+        "host": "instagram.com",
+        "visits": 8451
+      },
+      {
+        "host": "youtube.com",
+        "visits": 5070
+      },
+      {
+        "host": "github.com",
+        "visits": 3221
+      },
+      {
+        "host": "x.com",
+        "visits": 2650
+      },
+      {
+        "host": "vlr.gg",
+        "visits": 2383
+      },
+      {
+        "host": "reddit.com",
+        "visits": 2374
+      },
+      {
+        "host": "docs.google.com",
+        "visits": 1916
+      },
+      {
+        "host": "modrinth.com",
+        "visits": 1897
+      },
+      {
+        "host": "gemini.google.com",
+        "visits": 1618
+      }
+    ],
+    "videos": 2339,
+    "searches": 14359
+  },
+  "minecraft": {
+    "minutes": 24929,
+    "sessions": 190,
+    "days": {
+      "2026-01-01": 33,
+      "2026-01-02": 198,
+      "2026-01-03": 98,
+      "2026-01-04": 606,
+      "2026-01-05": 298,
+      "2026-01-06": 88,
+      "2026-01-07": 117,
+      "2026-01-08": 74,
+      "2026-01-09": 216,
+      "2026-01-10": 109,
+      "2026-01-11": 1,
+      "2026-01-12": 12,
+      "2026-01-17": 1,
+      "2026-01-18": 362,
+      "2026-01-19": 242,
+      "2026-01-20": 545,
+      "2026-01-21": 335,
+      "2026-01-22": 531,
+      "2026-01-23": 250,
+      "2026-01-24": 140,
+      "2026-01-25": 359,
+      "2026-01-27": 395,
+      "2026-01-28": 46,
+      "2026-01-29": 381,
+      "2026-01-30": 334,
+      "2026-01-31": 458,
+      "2026-02-01": 564,
+      "2026-02-02": 341,
+      "2026-02-03": 203,
+      "2026-02-04": 816,
+      "2026-02-05": 92,
+      "2026-02-06": 483,
+      "2026-02-07": 358,
+      "2026-02-08": 456,
+      "2026-02-09": 581,
+      "2026-02-10": 77,
+      "2026-02-11": 5,
+      "2026-02-12": 446,
+      "2026-02-13": 404,
+      "2026-02-14": 163,
+      "2026-02-15": 584,
+      "2026-02-16": 209,
+      "2026-02-17": 571,
+      "2026-02-18": 520,
+      "2026-02-19": 344,
+      "2026-02-20": 169,
+      "2026-02-21": 206,
+      "2026-02-22": 523,
+      "2026-02-23": 699,
+      "2026-02-24": 469,
+      "2026-03-03": 17,
+      "2026-03-04": 207,
+      "2026-03-30": 2,
+      "2026-05-31": 255,
+      "2026-06-01": 155,
+      "2026-06-02": 2,
+      "2026-06-05": 291,
+      "2026-06-06": 894,
+      "2026-06-07": 374,
+      "2026-06-14": 2,
+      "2026-07-21": 5,
+      "2026-07-23": 2,
+      "2026-07-30": 100,
+      "2026-07-31": 43,
+      "2026-08-01": 174,
+      "2026-08-12": 24,
+      "2026-08-13": 213,
+      "2026-08-14": 13,
+      "2026-08-15": 84,
+      "2026-08-18": 2,
+      "2026-09-03": 111,
+      "2026-09-04": 34,
+      "2026-09-05": 98,
+      "2026-09-06": 270,
+      "2026-09-07": 277,
+      "2026-09-09": 138,
+      "2026-09-10": 169,
+      "2026-09-11": 369,
+      "2026-09-15": 2,
+      "2026-09-29": 6,
+      "2026-11-06": 9,
+      "2026-11-07": 279,
+      "2026-11-08": 559,
+      "2026-11-09": 158,
+      "2026-11-10": 205,
+      "2026-11-11": 112,
+      "2026-12-07": 15,
+      "2026-12-23": 120,
+      "2026-12-24": 707,
+      "2026-12-25": 373,
+      "2026-12-26": 588,
+      "2026-12-27": 468,
+      "2026-12-28": 106,
+      "2026-12-29": 451,
+      "2026-12-30": 523,
+      "2026-12-31": 414
+    },
+    "clock": [
+      115,
+      60,
+      60,
+      32,
+      0,
+      49,
+      458,
+      1046,
+      1700,
+      1877,
+      2012,
+      1903,
+      1615,
+      1486,
+      1414,
+      1534,
+      1745,
+      1628,
+      1759,
+      1650,
+      1440,
+      543,
+      401,
+      404
+    ],
+    "instances": [
+      {
+        "name": "GT New Horizons",
+        "minutes": 15124,
+        "sessions": 86,
+        "version": null
+      },
+      {
+        "name": "Latest",
+        "minutes": 9801,
+        "sessions": 104,
+        "version": "26.4.1"
+      },
+      {
+        "name": "Testing",
+        "minutes": 4,
+        "sessions": 0,
+        "version": "1.21.11"
+      }
+    ],
+    "longest": {
+      "day": "2026-02-23",
+      "minutes": 649,
+      "instance": "GT New Horizons"
+    }
+  }
+}

@@ -5,6 +5,7 @@ import { allPosts, allReviews } from "content-collections"
 import type { SlimPost, SlimReview } from "@/lib/content"
 import { slimPost, slimReview } from "@/lib/content"
 import { SECTIONS } from "@/lib/sections"
+import { VOLUMES } from "@/lib/annual/volumes"
 import { BlogCard } from "@/components/blog/blog-card"
 import { ReviewCard } from "@/components/reviews/review-card"
 import { ProjectCard } from "@/components/projects/project-card"
@@ -61,6 +62,7 @@ export default function Page() {
           reviews: allReviews.length,
           projects: PROJECTS.length,
         }}
+        annual={VOLUMES[0]}
       />
       <SectionShell
         id="blog"

@@ -1,0 +1,3012 @@
+/*
+ * velolib Annual · Vol. 2026, "Catalog Card".
+ * Library ephemera: ruled index cards, a red header rule, rod holes and
+ * rubber stamps on a deep sky-ink desk. Every selector is scoped to .vol-2026.
+ *
+ * Cards are size containers. Their font-size follows the card width, and
+ * everything inside is sized in em, so a card looks the same on a phone, a
+ * desktop and a 1080×1350 Instagram slide. Narrow cards (phones and IG, which
+ * renders at 540 CSS px with DPR 2) are 4:5 portrait. Wide cards are landscape.
+ */
+
+/* Registered so an em value resolves once, on .card, and children inherit
+   the absolute length instead of re-resolving it at their own font size. */
+@property --v26-line {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+@property --v26-header {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+@property --v26-pad {
+  syntax: "<length>";
+  inherits: true;
+  initial-value: 0px;
+}
+
+.vol-2026 {
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .07 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  /* Soft, uneven blotches in the card stock, under the fine grain. No direction, so nothing reads as a line. */
+  --mottle: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='600' preserveAspectRatio='none'><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='.006' numOctaves='4' seed='11' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .5 0 0 0 0 .4 0 0 0 0 .25 0 0 0 .5 -.18'/></filter><rect width='100%' height='100%' filter='url(%23m)'/></svg>");
+  /* A light speckle for the dark desk, which the brown grain can't show on. */
+  --desk-grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .8 0 0 0 0 .85 0 0 0 0 .95 0 0 0 .06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  --desk: oklch(0.23 0.04 245);
+  --desk-hi: oklch(0.3 0.05 240);
+  --paper: oklch(0.965 0.016 85);
+  --paper-shade: oklch(0.925 0.022 82);
+  --rule: oklch(0.8 0.07 232 / 0.55);
+  --margin: oklch(0.63 0.17 25);
+  --ink: oklch(0.24 0.02 260);
+  --ink-soft: oklch(0.46 0.02 260);
+  --ink-faint: oklch(0.62 0.015 260);
+  /* The site's sky and sea, mixed down into stamp inks. */
+  --stamp-sky: oklch(0.52 0.13 236);
+  --stamp-sea: oklch(0.52 0.11 163);
+  --stamp-red: oklch(0.54 0.17 25);
+  --stamp-grass: oklch(0.55 0.13 135);
+  --sky: var(--color-sky-300);
+  --sea: var(--color-sea-300);
+
+  --font-typed: var(--font-courier), var(--font-japanese), ui-monospace, monospace;
+  --font-title: "Merriweather Variable", var(--font-japanese), Georgia, serif;
+
+  min-height: 100dvh;
+  background-color: var(--desk);
+  background-image:
+    var(--desk-grain),
+    radial-gradient(ellipse 90% 60% at 50% 0%, var(--desk-hi), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 0% 100%, oklch(0.3 0.06 200 / 0.6), transparent 70%),
+    radial-gradient(ellipse 50% 40% at 100% 60%, oklch(0.32 0.07 270 / 0.45), transparent 70%);
+  background-size: 240px 240px, auto, auto, auto;
+  background-attachment: fixed;
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
+
+.vol-2026 ::selection {
+  background: oklch(0.85 0.09 232);
+  color: var(--ink);
+}
+
+/* ---- The card ----------------------------------------------------------- */
+
+.vol-2026 .card {
+  container: card / inline-size;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 0.6cqw;
+  background-color: var(--paper);
+  /* Card stock: fine grain, faint blotches, and edges a shade darker with age.
+     Ruled lines are drawn only under text that sits on them (.on-lines), so
+     nothing else cuts across a rule. */
+  background-image:
+    var(--grain),
+    var(--mottle),
+    radial-gradient(ellipse 75% 70% at 45% 40%, transparent 55%, oklch(0.6 0.06 70 / 0.16) 100%),
+    linear-gradient(160deg, oklch(1 0.01 90 / 0.5), transparent 45%);
+  /* The blotches cover the card once: a repeating tile shows its seam. */
+  background-size: 240px 240px, 100% 100%, 100% 100%, 100% 100%;
+  box-shadow:
+    0 1px 0 oklch(1 0 0 / 0.6) inset,
+    0 0.4em 1.2em oklch(0 0 0 / 0.35),
+    0 0.1em 0.2em oklch(0 0 0 / 0.25);
+  /* Container units resolve against the nearest ancestor container, which is
+     .card-frame. The card's own container only serves its children. */
+  font-size: 3.1cqw;
+  --v26-line: 2.2em;
+  --v26-header: 4.4em;
+  --v26-pad: 1.6em;
+}
+
+.vol-2026 .card-frame {
+  container: frame / inline-size;
+}
+
+/* The section number, printed huge and faint, bleeding off the bottom right. */
+.vol-2026 .card-mark {
+  position: absolute;
+  right: -0.06em;
+  bottom: -0.2em;
+  z-index: 0;
+  font-family: var(--font-title);
+  font-size: 15em;
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.06em;
+  color: oklch(0.55 0.07 70 / 0.1);
+  pointer-events: none;
+  user-select: none;
+}
+
+.vol-2026 .card-body {
+  z-index: 1;
+}
+
+@container frame (min-width: 760px) {
+  .vol-2026 .card-frame > .card {
+    aspect-ratio: 16 / 10;
+    font-size: 1.42cqw;
+  }
+}
+
+.vol-2026 .card-body {
+  position: absolute;
+  inset: var(--v26-header) 0 0 0;
+  padding: 0.95em var(--v26-pad) 3em;
+}
+
+/* The red rule under the header, and the left margin line. */
+.vol-2026 .card::before {
+  content: "";
+  position: absolute;
+  inset: var(--v26-header) 0 auto 0;
+  height: 0;
+  border-top: 0.12em solid var(--margin);
+  border-bottom: 0.06em solid var(--margin);
+  padding-top: 0.14em;
+  z-index: 1;
+}
+
+/* The rod hole that keeps a card in its drawer. */
+.vol-2026 .card::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 1.1em;
+  width: 1.5em;
+  height: 1.5em;
+  translate: -50% 0;
+  border-radius: 999px;
+  background: var(--desk);
+  box-shadow: inset 0 0.12em 0.25em oklch(0 0 0 / 0.55);
+}
+
+.vol-2026 .card-head {
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: var(--v26-header);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1em;
+  padding: 0 var(--v26-pad);
+  font-family: var(--font-typed);
+  font-size: 0.82em;
+  letter-spacing: 0.04em;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+}
+
+.vol-2026 .card-head > span {
+  white-space: nowrap;
+}
+
+/* Portrait cards are too narrow for the series name. */
+.vol-2026 .card-head-series {
+  display: none;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .card-head-series {
+    display: inline;
+  }
+}
+
+.vol-2026 .card-head b {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* ---- Type ---------------------------------------------------------------- */
+
+.vol-2026 .typed {
+  font-family: var(--font-typed);
+}
+
+.vol-2026 .title {
+  font-family: var(--font-title);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.02;
+  color: var(--ink);
+}
+
+.vol-2026 .kicker {
+  font-family: var(--font-typed);
+  font-size: 0.8em;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+/* Text that sits on ruled lines: each line of it gets its own rule. */
+.vol-2026 .on-lines {
+  line-height: var(--v26-line);
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent calc(var(--v26-line) - 1px),
+    var(--rule) calc(var(--v26-line) - 1px),
+    var(--rule) var(--v26-line)
+  );
+}
+
+/* ---- Page ---------------------------------------------------------------- */
+
+.vol-2026 .stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(2.5rem, 8vw, 5rem);
+  width: min(100% - 2rem, 1120px);
+  margin-inline: auto;
+  padding-block: clamp(1.5rem, 5vw, 4rem) 6rem;
+}
+
+/* A faint, blurred wall of the year's posters under the whole desk. */
+.vol-2026 .desk-mosaic {
+  position: fixed;
+  inset: -10%;
+  z-index: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 14px;
+  rotate: -8deg;
+  opacity: 0.16;
+  filter: blur(3px) saturate(1.2);
+  pointer-events: none;
+}
+
+.vol-2026 .desk-mosaic span {
+  aspect-ratio: 68 / 100;
+  border-radius: 4px;
+  background: center / cover no-repeat;
+}
+
+.vol-2026 .stack {
+  position: relative;
+  z-index: 1;
+}
+
+/* Cards sit square on the desk: a rotated card rasterises its text soft.
+   Tilt is kept for images and stamps, never for running text. */
+.vol-2026 .stack > .card-frame {
+  width: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .vol-2026 .stack > .card-frame {
+    animation: vol2026-deal linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 40%;
+  }
+}
+
+@keyframes vol2026-deal {
+  from {
+    opacity: 0;
+    translate: 0 2.5rem;
+  }
+}
+
+/* The IG frame: one card at 540×675 CSS px, captured at DPR 2. */
+.vol-2026 .ig-frame {
+  width: 540px;
+  height: 675px;
+  overflow: hidden;
+}
+
+.vol-2026 .ig-frame > .card-frame > .card {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* The link preview: the cover at 1200×630, with two rows of tiles instead of three. */
+.vol-2026 .og-frame {
+  width: 1200px;
+  height: 630px;
+  overflow: hidden;
+}
+
+.vol-2026 .og-frame > .card-frame > .card {
+  aspect-ratio: auto;
+  height: 630px;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.vol-2026 .og-frame .card::after,
+.vol-2026 .og-frame .cover-grid span:first-child,
+.vol-2026 .og-frame .cover-grid span:nth-child(n + 10) {
+  display: none;
+}
+
+.vol-2026 .og-frame .cover-main {
+  font-size: 1.55em;
+}
+
+/* ---- Cover: a plain grid of photos and stills, with the title under it ---- */
+
+.vol-2026 .card.cover {
+  display: flex;
+  flex-direction: column;
+}
+
+.vol-2026 .card.cover::before {
+  content: none;
+}
+
+.vol-2026 .cover-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.vol-2026 .cover-grid span {
+  position: relative;
+  aspect-ratio: 16 / 9;
+}
+
+.vol-2026 .cover-grid img,
+.vol-2026 .goodbye img {
+  object-fit: cover;
+}
+
+.vol-2026 .cover-main {
+  padding: 1.3em var(--v26-pad) 0;
+}
+
+.vol-2026 .cover-main h1 {
+  margin: 0;
+  font-size: 3.4em;
+}
+
+.vol-2026 .cover-main h1 span {
+  background: linear-gradient(100deg, var(--stamp-sky), var(--stamp-sea));
+  background-clip: text;
+  color: transparent;
+}
+
+.vol-2026 .cover-main p {
+  margin: 0;
+}
+
+.vol-2026 .cover-main .cover-vol {
+  margin: 0.25em 0 0.55em;
+  font-size: 1.3em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .cover-stats {
+  font-size: 0.82em;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .cover-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .vol-2026 .cover-main {
+    padding-top: 1.1em;
+  }
+
+  .vol-2026 .cover-main .cover-vol {
+    margin: 0.15em 0 0.4em;
+  }
+
+  .vol-2026 .cover-stats {
+    font-size: 0.95em;
+  }
+}
+
+/* ---- Posters, shared by every section ------------------------------------ */
+
+.vol-2026 .poster {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 68 / 100;
+  border-radius: 0.18em;
+  background: var(--paper-shade);
+  box-shadow:
+    0 0.1em 0.25em oklch(0 0 0 / 0.25),
+    0 0 0 0.04em oklch(0 0 0 / 0.15);
+  transition: translate 0.2s, rotate 0.2s;
+}
+
+.vol-2026 .poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vol-2026 a.poster:hover {
+  translate: 0 -0.15em;
+  rotate: -1deg;
+}
+
+/* A strip of translucent tape, for posters pinned to a card. */
+.vol-2026 .taped {
+  position: relative;
+}
+
+.vol-2026 .taped::before {
+  content: "";
+  position: absolute;
+  top: -0.45em;
+  left: 50%;
+  z-index: 1;
+  width: 2.6em;
+  height: 0.9em;
+  translate: -50% 0;
+  rotate: -4deg;
+  background: oklch(0.93 0.04 95 / 0.75);
+  box-shadow: 0 0.05em 0.1em oklch(0 0 0 / 0.15);
+}
+
+/* ---- Manila: a book-pocket card, for Staff picks ------------------------ */
+
+.vol-2026 .card.card-manila {
+  --paper: oklch(0.86 0.06 80);
+  --paper-shade: oklch(0.8 0.06 75);
+  --rule: oklch(0.7 0.05 70 / 0.35);
+  --margin: oklch(0.5 0.08 50);
+  background-color: var(--paper);
+}
+
+/* ---- Contents ------------------------------------------------------------ */
+
+/* Every row has to clear the punched hole, so the rules sit closer here. */
+.vol-2026 .contents-list {
+  --v26-line: 1.58em;
+  margin: 0.4em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .contents-list li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6em;
+  break-inside: avoid;
+}
+
+.vol-2026 .contents-num {
+  flex: none;
+  width: 1.6em;
+  font-size: 0.85em;
+  color: var(--ink-faint);
+}
+
+.vol-2026 .contents-link {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+  min-width: 0;
+  white-space: nowrap;
+  color: inherit;
+  text-decoration: none;
+}
+
+.vol-2026 .contents-name {
+  font-family: var(--font-title);
+  font-weight: 700;
+}
+
+.vol-2026 .contents-list li:not([data-built]) .contents-name {
+  color: var(--ink-faint);
+}
+
+.vol-2026 a.contents-link:hover .contents-name,
+.vol-2026 a.contents-link:focus-visible .contents-name {
+  color: var(--stamp-sky);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.vol-2026 .contents-leader {
+  flex: 1;
+  min-width: 1em;
+  border-bottom: 0.14em dotted var(--ink-faint);
+}
+
+.vol-2026 .contents-page {
+  flex: none;
+  font-size: 0.85em;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .contents-list {
+    --v26-line: 2.8em;
+    columns: 2;
+    column-gap: 3em;
+    font-size: 1.15em;
+  }
+}
+
+/* ---- Circulation --------------------------------------------------------- */
+
+.vol-2026 .circ {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  height: 100%;
+}
+
+.vol-2026 .circ-head p {
+  margin: 0;
+}
+
+
+.vol-2026 .circ-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.6em;
+  margin: 0;
+}
+
+.vol-2026 .circ-stats div {
+  border-left: 0.12em solid var(--margin);
+  padding-left: 0.5em;
+}
+
+.vol-2026 .circ-stats dt {
+  font-size: 0.72em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .circ-stats dd {
+  margin: 0.1em 0 0;
+  font-size: 1.9em;
+}
+
+.vol-2026 .shelf {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.5em;
+  min-height: 0;
+  margin: 0;
+}
+
+.vol-2026 .shelf-rows {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.5em;
+  min-height: 0;
+}
+
+.vol-2026 .shelf-row {
+  display: flex;
+  flex: 1;
+  gap: 0.35em;
+  min-height: 0;
+}
+
+.vol-2026 .shelf-month {
+  display: flex;
+  flex-basis: 0;
+  flex-direction: column;
+  min-width: 1.4em;
+}
+
+.vol-2026 .shelf-books {
+  display: flex;
+  flex: 1;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 0.06em;
+  min-height: 0;
+  border-bottom: 0.32em solid oklch(0.38 0.06 55);
+  box-shadow: 0 0.25em 0.3em -0.15em oklch(0 0 0 / 0.35);
+}
+
+/* A spine is a vertical slice through the middle of the poster. */
+.vol-2026 .spine {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  max-width: 1.5em;
+  border-radius: 0.12em 0.12em 0 0;
+  background: var(--ink-soft) center / auto 100% no-repeat;
+  box-shadow:
+    inset 0.14em 0 0.12em -0.04em oklch(1 0 0 / 0.3),
+    inset -0.18em 0 0.15em -0.04em oklch(0 0 0 / 0.45);
+}
+
+/* The call-number label: white, with a medium-colored band. */
+.vol-2026 .spine::before {
+  content: "";
+  position: absolute;
+  bottom: 7%;
+  left: 14%;
+  right: 14%;
+  height: max(0.9em, 11%);
+  border-top: 0.28em solid var(--cloth);
+  border-radius: 0.06em;
+  background: var(--paper);
+  box-shadow: 0 0.04em 0.08em oklch(0 0 0 / 0.3);
+}
+
+.vol-2026 .shelf-label {
+  padding-top: 0.35em;
+  font-size: 0.7em;
+  text-align: center;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .shelf-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em 1.2em;
+  font-size: 0.72em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .shelf-legend i {
+  display: inline-block;
+  width: 0.85em;
+  height: 0.85em;
+  margin-right: 0.2em;
+  vertical-align: -0.1em;
+  border-radius: 0.1em;
+}
+
+.vol-2026 .shelf-note {
+  margin-left: auto;
+  font-style: italic;
+}
+
+.vol-2026 .circ-status {
+  margin: 0;
+  font-size: 0.72em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .circ-status span {
+  white-space: nowrap;
+}
+
+.vol-2026 .circ-status b {
+  color: var(--ink);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .circ {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+      "head stats"
+      "shelf shelf"
+      "status status";
+    column-gap: 3em;
+  }
+
+  .vol-2026 .circ-head { grid-area: head; }
+  .vol-2026 .circ-stats { grid-area: stats; align-self: end; }
+  .vol-2026 .shelf { grid-area: shelf; }
+  .vol-2026 .circ-status {
+    grid-area: status;
+    font-size: 0.8em;
+  }
+
+  .vol-2026 .circ-stats dd {
+    font-size: 2.3em;
+  }
+}
+
+/* ---- Shared section bits -------------------------------------------------- */
+
+/* Every card opens with its title: same size, same distance from the header rule. */
+.vol-2026 .card-body h2 {
+  margin: 0;
+  font-size: 2em;
+  text-wrap: balance;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .card-body {
+    padding-top: 1.2em;
+  }
+
+  .vol-2026 .card-body h2 {
+    font-size: 2.8em;
+  }
+}
+
+.vol-2026 .card-body p {
+  margin: 0;
+}
+
+/* The heading's lead number wears the site's sky-to-sea gradient. */
+.vol-2026 .title .num {
+  background: linear-gradient(100deg, var(--stamp-sky), var(--stamp-sea));
+  background-clip: text;
+  color: transparent;
+}
+
+/* One plain line under a heading, in place of a second heading line. */
+.vol-2026 .marg-main > .title-sub {
+  margin-bottom: 0.8em;
+}
+
+.vol-2026 .card-body .title-sub {
+  margin-top: 0.4em;
+  text-wrap: balance;
+  font-size: 1.05em;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .card-body a {
+  color: inherit;
+  text-decoration-color: var(--rule);
+  text-underline-offset: 0.18em;
+}
+
+.vol-2026 .card-body a:hover {
+  color: var(--stamp-sky);
+}
+
+/* ---- Plates: one still a month, mounted with photo corners ------------- */
+
+.vol-2026 .plates {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55em;
+  height: 100%;
+}
+
+.vol-2026 .plates-grid {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(2, minmax(0, 13.2em));
+  justify-content: space-evenly;
+  align-content: space-between;
+  gap: 0.6em 1.2em;
+  min-height: 0;
+}
+
+.vol-2026 .plate {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+  min-width: 0;
+  margin: 0;
+}
+
+/* Only the photo tilts; the caption stays square so its text stays sharp. */
+.vol-2026 .plate:nth-child(4n + 1) .plate-photo { rotate: -0.8deg; }
+.vol-2026 .plate:nth-child(4n + 2) .plate-photo { rotate: 0.6deg; }
+.vol-2026 .plate:nth-child(4n + 3) .plate-photo { rotate: 0.5deg; }
+.vol-2026 .plate:nth-child(4n) .plate-photo { rotate: -0.6deg; }
+
+.vol-2026 .plate-photo {
+  position: relative;
+  display: block;
+  aspect-ratio: 2 / 1;
+  border: 0.28em solid oklch(0.99 0.005 85);
+  background: var(--ink);
+  box-shadow: 0 0.15em 0.4em oklch(0 0 0 / 0.28);
+  transition: translate 0.2s;
+}
+
+.vol-2026 a.plate-photo:hover {
+  translate: 0 -0.15em;
+}
+
+.vol-2026 .plate-photo img {
+  object-fit: cover;
+}
+
+/* Black paper photo corners, top-left and bottom-right. */
+.vol-2026 .plate-photo::before,
+.vol-2026 .plate-photo::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  width: 1.1em;
+  height: 1.1em;
+  background: oklch(0.2 0.01 260);
+}
+
+.vol-2026 .plate-photo::before {
+  top: -0.4em;
+  left: -0.4em;
+  clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.vol-2026 .plate-photo::after {
+  right: -0.4em;
+  bottom: -0.4em;
+  clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+.vol-2026 .plate[data-missing] .plate-photo {
+  display: grid;
+  place-items: center;
+  border: 0.1em dashed var(--ink-faint);
+  background: repeating-linear-gradient(135deg, transparent 0 0.4em, oklch(0 0 0 / 0.04) 0.4em 0.8em);
+  box-shadow: none;
+}
+
+.vol-2026 .plate-missing {
+  font-size: 0.7em;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-faint);
+}
+
+.vol-2026 .plate figcaption {
+  min-width: 0;
+  line-height: 1.3;
+}
+
+/* A paper tab on the photo's bottom edge, so the title gets a full line. */
+.vol-2026 .plate-month {
+  position: relative;
+  z-index: 2;
+  display: block;
+  width: fit-content;
+  margin-top: -2.05em;
+  padding: 0.15em 0.6em 0.1em 0.5em;
+  background: var(--paper);
+  font-size: 0.64em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--margin);
+}
+
+.vol-2026 .plate-title {
+  display: block;
+  margin-top: 0.3em;
+  font-family: var(--font-title);
+  font-size: 0.73em;
+  font-style: italic;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+/* Episode (or credit) on the left, the one-line verdict on the right. */
+.vol-2026 .plate-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6em;
+  width: 100%;
+  min-width: 0;
+}
+
+.vol-2026 .plate-source {
+  flex: none;
+  font-size: 0.62em;
+  color: var(--ink-soft);
+}
+
+/* Wraps to a second line on narrow (portrait) cards rather than being cut off. */
+.vol-2026 .plate-caption {
+  min-width: 0;
+  font-size: 0.64em;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: right;
+  color: var(--stamp-sky);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .plates-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-content: space-evenly;
+    gap: 0.7em 2.2em;
+  }
+
+  .vol-2026 .plate-photo {
+    aspect-ratio: 16 / 9;
+  }
+
+  .vol-2026 .plate-month,
+  .vol-2026 .plate-source {
+    font-size: 0.74em;
+  }
+
+  .vol-2026 .plate-caption {
+    overflow: hidden;
+    font-size: 0.78em;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  .vol-2026 .plate-title {
+    font-size: 0.95em;
+  }
+}
+
+/* ---- Openings and endings: plates again, one column of each on portrait cards ---- */
+
+.vol-2026 .themes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+  height: 100%;
+}
+
+.vol-2026 .themes-groups {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 1.2em;
+  min-height: 0;
+}
+
+.vol-2026 .themes-groups section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  min-height: 0;
+}
+
+.vol-2026 .themes-label {
+  margin: 0;
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--margin);
+}
+
+.vol-2026 .themes-groups ul {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .theme .plate-photo {
+  aspect-ratio: 2.4 / 1;
+}
+
+.vol-2026 .theme-text {
+  line-height: 1.3;
+}
+
+.vol-2026 .theme-song {
+  font-family: var(--font-title);
+  font-size: 0.76em;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.vol-2026 .theme-from {
+  font-size: 0.62em;
+  color: var(--ink-soft);
+}
+
+/* A paper tab on the photo's bottom edge, like the months on the highlights. */
+.vol-2026 .card-body .theme-caption {
+  position: relative;
+  z-index: 2;
+  width: fit-content;
+  margin: -2.2em 0 0.7em;
+  padding: 0.15em 0.6em 0.15em 0.5em;
+  background: var(--paper);
+  font-size: 0.64em;
+  font-weight: 600;
+  color: var(--stamp-sky);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .themes-groups {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: space-evenly;
+    justify-content: stretch;
+    gap: 0.6em;
+  }
+
+  .vol-2026 .themes-groups ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0 2.2em;
+  }
+
+  .vol-2026 .themes-label {
+    font-size: 0.8em;
+  }
+
+  .vol-2026 .theme .plate-photo {
+    aspect-ratio: 2.35 / 1;
+  }
+
+  .vol-2026 .card-body .theme-caption {
+    font-size: 0.78em;
+  }
+
+  .vol-2026 .theme-song {
+    font-size: 0.95em;
+  }
+
+  .vol-2026 .theme-from {
+    font-size: 0.78em;
+  }
+}
+
+/* ---- Not anime: a list on portrait cards, a shelf of posters on wide ones ---- */
+
+.vol-2026 .others {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1em;
+  height: 100%;
+}
+
+.vol-2026 .others-list {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: space-between;
+  gap: 0.7em 1.4em;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .others-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.8em;
+  min-width: 0;
+}
+
+.vol-2026 .others-list .poster {
+  flex: none;
+  width: 3.35em;
+}
+
+.vol-2026 .others-list li > div {
+  min-width: 0;
+}
+
+.vol-2026 .others-title {
+  font-family: var(--font-title);
+  font-size: 0.86em;
+  font-weight: 700;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+.vol-2026 .others-title a {
+  text-decoration: none;
+}
+
+.vol-2026 .card-body .others-kind {
+  margin-top: 0.3em;
+  font-size: 0.66em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .others-rating {
+  font-size: 0.72em;
+  font-weight: 700;
+  color: var(--stamp-sky);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .others-list {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    align-content: space-evenly;
+    gap: 1em;
+  }
+
+  .vol-2026 .others-list li {
+    align-items: flex-start;
+    gap: 0.7em;
+  }
+
+  .vol-2026 .others-list .poster {
+    width: 6.6em;
+  }
+
+  .vol-2026 .others-title {
+    font-size: 0.92em;
+  }
+
+  .vol-2026 .card-body .others-kind,
+  .vol-2026 .others-rating {
+    font-size: 0.74em;
+  }
+}
+
+/* Next year's list is the same, three across, with more to fit. On wide cards the
+   titles go under the posters. */
+.vol-2026 .next-list {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4em 0.8em;
+}
+
+.vol-2026 .next-list li {
+  gap: 0.6em;
+}
+
+.vol-2026 .next-list .poster {
+  width: 2.85em;
+}
+
+.vol-2026 .next-list .others-title {
+  font-size: 0.68em;
+  line-height: 1.2;
+}
+
+.vol-2026 .card-body .next-out {
+  font-size: 0.62em;
+  color: var(--stamp-sky);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .next-list {
+    grid-template-columns: repeat(9, minmax(0, 1fr));
+    gap: 0.8em 0.9em;
+  }
+
+  .vol-2026 .next-list li {
+    flex-direction: column;
+    gap: 0.5em;
+  }
+
+  .vol-2026 .next-list .poster {
+    width: 100%;
+    max-width: 6.2em;
+  }
+
+  .vol-2026 .next-list .others-title {
+    font-size: 0.78em;
+    text-wrap: pretty;
+  }
+
+  .vol-2026 .card-body .next-out {
+    font-size: 0.72em;
+  }
+}
+
+/* ---- Hours of use -------------------------------------------------------- */
+
+.vol-2026 .hours {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 11em;
+  grid-template-areas:
+    "title title"
+    "facts facts"
+    "clock moments";
+  grid-template-rows: auto auto minmax(0, 1fr);
+  column-gap: 1.2em;
+  height: 100%;
+}
+
+.vol-2026 .hours-text {
+  display: contents;
+}
+
+.vol-2026 .hours h2 { grid-area: title; }
+
+.vol-2026 .hours-facts {
+  grid-area: facts;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6em 1.2em;
+  margin: 1.1em 0 0.4em;
+}
+
+/* First watch, longest binge, last watch: three posters on the card. */
+.vol-2026 .hours-moments {
+  grid-area: moments;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  gap: 1em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .hours-moments li {
+  display: flex;
+  align-items: center;
+  gap: 0.6em;
+  min-width: 0;
+}
+
+.vol-2026 .hours-moments .poster {
+  flex: none;
+  width: 3.6em;
+}
+
+.vol-2026 .hours-moments li:nth-child(2) .poster {
+  rotate: 2deg;
+}
+
+.vol-2026 .hours-moments li:nth-child(odd) .poster {
+  rotate: -2deg;
+}
+
+.vol-2026 .hours-moments p {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+  min-width: 0;
+  font-size: 0.74em;
+  line-height: 1.3;
+}
+
+.vol-2026 .hours-moments p span:first-child {
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .hours-moments b {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  font-family: var(--font-title);
+  font-size: 1.1em;
+}
+
+.vol-2026 .hours-moments p span:last-child {
+  color: var(--stamp-sky);
+}
+
+.vol-2026 .hours-facts dt {
+  font-family: var(--font-typed);
+  font-size: 0.68em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .hours-facts dd {
+  margin: 0.15em 0 0;
+  font-family: var(--font-title);
+  font-size: 1.35em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.vol-2026 .hours-clock {
+  grid-area: clock;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3em;
+  min-height: 0;
+  margin: 0;
+}
+
+.vol-2026 .clock {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+}
+
+.vol-2026 .clock-grid {
+  fill: none;
+  stroke: var(--rule);
+  stroke-width: 0.4;
+  stroke-dasharray: 1 2;
+}
+
+.vol-2026 .clock-base {
+  fill: none;
+  stroke: var(--ink-soft);
+  stroke-width: 0.5;
+  opacity: 0.5;
+}
+
+.vol-2026 .clock-tick {
+  stroke: var(--ink-soft);
+  stroke-width: 0.5;
+  opacity: 0.5;
+}
+
+.vol-2026 .clock-tick.major {
+  stroke-width: 0.9;
+  opacity: 0.9;
+}
+
+.vol-2026 .clock-label {
+  font-family: var(--font-typed);
+  font-size: 8px;
+  fill: var(--ink-soft);
+}
+
+.vol-2026 .clock-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3em 1.2em;
+  font-size: 0.66em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .clock-legend i,
+.vol-2026 .marg-split-legend i,
+.vol-2026 .due-scale i {
+  display: inline-block;
+  width: 0.85em;
+  height: 0.85em;
+  margin-right: 0.2em;
+  vertical-align: -0.1em;
+  border-radius: 0.1em;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .hours {
+    grid-template-columns: 1.1fr 1fr;
+    grid-template-areas:
+      "title clock"
+      "facts clock"
+      "moments clock";
+    grid-template-rows: auto auto 1fr;
+    column-gap: 3em;
+  }
+
+  .vol-2026 .hours-moments {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-self: end;
+    gap: 1.4em;
+  }
+
+  .vol-2026 .hours-moments li {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.7em;
+  }
+
+  .vol-2026 .hours-moments .poster {
+    width: 6.4em;
+  }
+
+  .vol-2026 .hours-moments p {
+    font-size: 0.8em;
+  }
+
+  .vol-2026 .hours-clock {
+    flex-direction: column;
+  }
+
+  .vol-2026 .hours-facts {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 1.1em 2em;
+    align-content: start;
+    font-size: 0.95em;
+  }
+
+  .vol-2026 .clock {
+    max-width: 100%;
+    max-height: 28em;
+  }
+}
+
+/* ---- Date due ------------------------------------------------------------ */
+
+.vol-2026 .due {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1em;
+  height: 100%;
+}
+
+
+.vol-2026 .due-map {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
+  margin: 0;
+}
+
+.vol-2026 .due-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+  font-size: 0.7em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .due-caption span:first-child {
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.vol-2026 .heatmap {
+  width: 100%;
+  height: auto;
+}
+
+.vol-2026 .heatmap-month {
+  font-family: var(--font-typed);
+  font-size: 6.5px;
+  fill: var(--ink-soft);
+}
+
+/* Portrait has room for a by-month view under the two calendars. */
+.vol-2026 .due-months {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.4em;
+  min-height: 0;
+  margin: 0;
+}
+
+.vol-2026 .due-months-bars {
+  display: flex;
+  flex: 1;
+  gap: 0.5em;
+  min-height: 0;
+}
+
+.vol-2026 .due-month {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25em;
+}
+
+.vol-2026 .due-month-bars {
+  display: flex;
+  flex: 1;
+  align-items: flex-end;
+  gap: 0.12em;
+  width: 100%;
+  border-bottom: 0.1em solid var(--ink-soft);
+}
+
+.vol-2026 .due-month-bars i {
+  flex: 1;
+  border-radius: 0.1em 0.1em 0 0;
+}
+
+.vol-2026 .due-month > span {
+  font-size: 0.64em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .due-month .poster {
+  flex: none;
+  width: 100%;
+  margin-top: 0.2em;
+}
+
+.vol-2026 .due-month:nth-child(odd) .poster {
+  rotate: -2deg;
+}
+
+.vol-2026 .due-month:nth-child(even) .poster {
+  rotate: 2deg;
+}
+
+.vol-2026 .due-foot {
+  font-size: 0.72em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .due-foot b {
+  color: var(--ink);
+}
+
+.vol-2026 .due-scale i {
+  margin: 0 0.05em;
+}
+
+@container card (min-width: 760px) {
+
+  .vol-2026 .due-caption {
+    font-size: 0.85em;
+  }
+
+  /* Calendars on the left, months on the right. */
+  .vol-2026 .due {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    grid-template-rows: auto auto auto 1fr auto;
+    gap: 1em 2.4em;
+  }
+
+  .vol-2026 .due-head,
+  .vol-2026 .due-foot {
+    grid-column: 1 / -1;
+  }
+
+  .vol-2026 .due-map {
+    grid-column: 1;
+  }
+
+  .vol-2026 .due-months {
+    grid-column: 2;
+    grid-row: 2 / 5;
+  }
+
+  .vol-2026 .due-months-bars {
+    gap: 0.4em;
+  }
+
+  .vol-2026 .due-foot {
+    margin-top: auto;
+  }
+
+  .vol-2026 .due-foot {
+    font-size: 0.85em;
+  }
+}
+
+/* ---- Condition report ---------------------------------------------------- */
+
+.vol-2026 .cond {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9em;
+  height: 100%;
+}
+
+.vol-2026 .card-body .cond-note {
+  margin-top: 0.5em;
+  text-wrap: balance;
+  font-size: 0.75em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .cond-grid {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 2em repeat(3, minmax(0, 1fr));
+  grid-template-rows: auto repeat(3, 1fr);
+  gap: 0.35em;
+  min-height: 0;
+}
+
+.vol-2026 .cond-row {
+  display: contents;
+}
+
+.vol-2026 .cond-axis {
+  align-self: end;
+  font-size: 0.7em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .cond-row > .cond-axis {
+  align-self: center;
+  writing-mode: vertical-rl;
+  rotate: 180deg;
+  justify-self: center;
+}
+
+.vol-2026 .cond-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2em;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0.5em 0.6em;
+  border: 0.08em solid oklch(from var(--stamp-sky) l c h / 0.35);
+  border-radius: 0.3em;
+  background: color-mix(in oklch, var(--stamp-sky) calc(var(--fill) * 40%), var(--paper));
+}
+
+.vol-2026 .cond-cell[data-empty] {
+  border-style: dashed;
+  background: transparent;
+  opacity: 0.55;
+}
+
+.vol-2026 .cond-count {
+  font-size: 2em;
+  line-height: 1;
+}
+
+/* The cell's best-rated posters, fanned like cards in a hand. */
+.vol-2026 .cond-fan {
+  display: flex;
+  align-items: flex-end;
+  margin-top: auto;
+  padding-left: 0.1em;
+}
+
+.vol-2026 .cond-fan .poster {
+  flex: none;
+  width: 1.9em;
+  margin-right: -0.95em;
+  rotate: calc((var(--i, 0) - 2) * 4deg);
+}
+
+.vol-2026 .cond-fan .poster:nth-child(1) { --i: 0; }
+.vol-2026 .cond-fan .poster:nth-child(2) { --i: 1; }
+.vol-2026 .cond-fan .poster:nth-child(3) { --i: 2; }
+.vol-2026 .cond-fan .poster:nth-child(4) { --i: 3; }
+.vol-2026 .cond-fan .poster:nth-child(5) { --i: 4; }
+
+.vol-2026 .cond-fan .poster:last-of-type {
+  margin-right: 0;
+}
+
+.vol-2026 .cond-more {
+  align-self: center;
+  margin-left: 0.4em;
+  font-size: 0.64em;
+  color: var(--ink-soft);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .cond {
+    display: grid;
+    grid-template-columns: 0.95fr 1.4fr;
+    column-gap: 3em;
+  }
+
+  .vol-2026 .card-body .cond-note {
+    font-size: 0.9em;
+  }
+
+  .vol-2026 .cond-fan {
+    padding-bottom: 0.2em;
+  }
+
+  .vol-2026 .cond-fan .poster {
+    width: 2.9em;
+    margin-right: -1.35em;
+  }
+
+  .vol-2026 .cond-fan .poster:last-of-type {
+    margin-right: 0;
+  }
+}
+
+/* ---- Staff picks --------------------------------------------------------- */
+
+.vol-2026 .picks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8em;
+  height: 100%;
+}
+
+.vol-2026 .picks-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.7em;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .pick {
+  display: flex;
+  flex: 1;
+  gap: 0.9em;
+  min-height: 0;
+}
+
+.vol-2026 .pick-poster {
+  flex: none;
+  aspect-ratio: 68 / 100;
+  height: 100%;
+  border: 0.25em solid oklch(0.98 0.01 85);
+  border-radius: 0.1em;
+  box-shadow: 0 0.2em 0.5em oklch(0 0 0 / 0.3);
+  rotate: -2deg;
+}
+
+.vol-2026 .pick:nth-child(2) .pick-poster {
+  rotate: 1.5deg;
+}
+
+.vol-2026 .pick-poster img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vol-2026 .pick-poster-empty {
+  border: 0.1em dashed var(--ink-faint);
+  box-shadow: none;
+  background: repeating-linear-gradient(135deg, transparent 0 0.4em, oklch(0 0 0 / 0.04) 0.4em 0.8em);
+}
+
+.vol-2026 .pick-text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5em;
+  min-width: 0;
+}
+
+/* The stamp shares a line with the rating, which saves a line per pick. */
+.vol-2026 .pick-tag {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.2em 0.5em;
+}
+
+/* A flat, filled label. Kept level and unmasked so it stays sharp at slide size. */
+.vol-2026 .pick-award {
+  --award: var(--stamp-sky);
+  display: inline-block;
+  padding: 0.4em 0.65em 0.35em;
+  border-radius: 0.25em;
+  background: var(--award);
+  color: oklch(0.98 0.01 85);
+  font-family: var(--font-typed);
+  font-size: 0.66em;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.vol-2026 .pick-award[data-ink="sea"] {
+  --award: var(--stamp-sea);
+}
+
+.vol-2026 .pick-award[data-ink="red"] {
+  --award: var(--stamp-red);
+}
+
+.vol-2026 .pick-name {
+  font-size: 1.15em;
+}
+
+.vol-2026 .pick[data-pending] .pick-name {
+  color: var(--ink-faint);
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* Sized so the longest tier name, "Beautifully Flawed", still fits beside the label. */
+.vol-2026 .pick-meta,
+.vol-2026 .pick-runners {
+  font-size: 0.62em;
+  color: var(--ink-soft);
+}
+
+/* Blurbs are never clipped. Wide cards show the full one; slides and phones,
+   which share the portrait layout, show the shorter igBlurb when there is one.
+   All three share one size. */
+.vol-2026 .pick-blurb {
+  margin-top: 0.1em;
+  font-size: 0.8em;
+  line-height: 1.42;
+}
+
+.vol-2026 .pick-blurb[data-full] {
+  display: none;
+}
+
+.vol-2026 .pick-blurb-ig {
+  font-size: 0.95em;
+}
+
+.vol-2026 .pick-runners {
+  line-height: 1.3;
+}
+
+.vol-2026 .pick-runners b {
+  color: var(--ink);
+}
+
+/* Runners-up are a web extra. The carousel shows the winners only. */
+.vol-2026 .ig-frame .pick-runners {
+  display: none;
+}
+
+/* On phones they take up to two more lines, so the lines above sit closer. */
+.vol-2026 .stack .pick-text:has(.pick-runners) {
+  gap: 0.35em;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .pick-blurb[data-full] {
+    display: block;
+  }
+
+  .vol-2026 .pick-blurb-ig {
+    display: none;
+  }
+
+  .vol-2026 .picks-list {
+    flex-direction: row;
+    gap: 2.5em;
+  }
+
+  .vol-2026 .pick {
+    position: relative;
+    flex-direction: column;
+  }
+
+  .vol-2026 .stack .pick-text:has(.pick-runners) {
+    gap: 0.5em;
+  }
+
+  /* The space beside the poster is free here. The blurbs need all the room below it. */
+  .vol-2026 .pick-runners {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: calc(9.5em / 0.7 + 1.8em);
+    display: flex;
+    flex-direction: column;
+    gap: 0.7em;
+    font-size: 0.7em;
+  }
+
+  .vol-2026 .pick-runner-comma {
+    display: none;
+  }
+
+  .vol-2026 .pick-poster {
+    height: auto;
+    width: 9.5em;
+    max-height: none;
+  }
+
+  .vol-2026 .pick-name {
+    font-size: 1.3em;
+  }
+
+  .vol-2026 .pick-award {
+    font-size: 0.76em;
+  }
+
+  /* Columns are too narrow for label and rating on one line in all three, so stack them in every one. */
+  .vol-2026 .pick-tag {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .vol-2026 .pick-blurb {
+    font-size: 0.85em;
+  }
+}
+
+/* ---- Marginalia ---------------------------------------------------------- */
+
+.vol-2026 .marg {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  height: 100%;
+}
+
+
+.vol-2026 .marg-split {
+  display: flex;
+  gap: 0.15em;
+  height: 1.1em;
+}
+
+.vol-2026 .marg-split span {
+  border-radius: 0.15em;
+}
+
+.vol-2026 .marg-split span:first-child,
+.vol-2026 .marg-key-reviews {
+  background: var(--stamp-sky);
+}
+
+.vol-2026 .marg-split span:last-child,
+.vol-2026 .marg-key-posts {
+  background: var(--stamp-sea);
+}
+
+.vol-2026 .marg-split-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.3em 1em;
+  margin-top: 0.5em;
+  font-size: 0.68em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .marg-posts {
+  margin: 0.8em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .marg-posts li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7em;
+  font-size: 0.95em;
+}
+
+.vol-2026 .marg-date {
+  flex: none;
+  width: 3.8em;
+  font-size: 0.82em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .marg-post {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  font-family: var(--font-title);
+  font-weight: 700;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.vol-2026 .marg-words {
+  font-size: 0.8em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .marg-main {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.vol-2026 .marg-main > * {
+  flex: none;
+}
+
+.vol-2026 .marg-top {
+  margin: auto 0;
+  padding-top: 0.8em;
+}
+
+.vol-2026 .marg-top figcaption {
+  margin-bottom: 0.6em;
+  font-size: 0.66em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.vol-2026 .marg-top ol {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.6em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .marg-top li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+}
+
+.vol-2026 .marg-top li:nth-child(odd) .poster {
+  rotate: -1.5deg;
+}
+
+.vol-2026 .marg-top li:nth-child(even) .poster {
+  rotate: 1.5deg;
+}
+
+.vol-2026 .marg-top span {
+  font-size: 0.64em;
+  color: var(--ink-soft);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .marg {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    column-gap: 3.5em;
+  }
+
+  .vol-2026 .marg-top {
+    align-self: start;
+    margin: 0;
+    padding-top: 0.6em;
+  }
+
+  .vol-2026 .marg-top ol {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---- Audio collection ---------------------------------------------------- */
+
+.vol-2026 .audio {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7em;
+  height: 100%;
+}
+
+.vol-2026 .audio-sub {
+  margin-top: 0.3em;
+  font-size: 0.72em;
+  color: var(--ink-soft);
+}
+
+/* In portrait the artist's minutes share the name's line, which leaves room for the months. */
+.vol-2026 .audio-top {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+}
+
+.vol-2026 .audio-top .kicker {
+  grid-column: 1 / -1;
+}
+
+.vol-2026 .audio-artist {
+  margin-top: 0.3em;
+  font-size: 1.7em;
+}
+
+.vol-2026 .audio-english {
+  margin-left: 0.5em;
+  font-family: var(--font-sans);
+  font-weight: 400;
+  letter-spacing: normal;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .audio-artist .audio-english {
+  font-size: 0.55em;
+}
+
+.vol-2026 .audio-artists,
+.vol-2026 .audio-hours {
+  display: none;
+}
+
+.vol-2026 .audio-artists {
+  font-size: 0.75em;
+  list-style: decimal;
+  color: var(--ink-soft);
+}
+
+/* Portrait cards have room for 5 tracks. The wide card shows all 10. */
+.vol-2026 .audio-tracks li:nth-child(n + 6) {
+  display: none;
+}
+
+.vol-2026 .audio-tracks {
+  --v26-line: 1.85em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .audio-tracks li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7em;
+  font-size: 0.85em;
+}
+
+.vol-2026 .audio-rank {
+  width: 1em;
+  color: var(--ink-faint);
+}
+
+.vol-2026 .audio-track {
+  display: flex;
+  flex: 1;
+  align-items: baseline;
+  gap: 0.5em;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.vol-2026 .audio-track-name {
+  overflow: hidden;
+  font-family: var(--font-title);
+  font-weight: 700;
+  text-overflow: ellipsis;
+}
+
+.vol-2026 .audio-track-artist {
+  overflow: hidden;
+  font-family: var(--font-sans), var(--font-japanese);
+  font-size: 0.8em;
+  text-overflow: ellipsis;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .audio-plays {
+  font-size: 0.8em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .audio-months {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.3em 1.2em;
+  align-content: start;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.64em;
+  line-height: 1.25;
+}
+
+.vol-2026 .audio-months li {
+  display: grid;
+  grid-template-columns: 2.6em minmax(0, 1fr);
+  align-items: baseline;
+}
+
+.vol-2026 .audio-month {
+  color: var(--ink-soft);
+}
+
+.vol-2026 .audio-month-track,
+.vol-2026 .audio-month-by {
+  grid-column: 2;
+  overflow: hidden;
+  font-family: var(--font-sans), var(--font-japanese);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.vol-2026 .audio-month-track {
+  font-weight: 600;
+}
+
+.vol-2026 .audio-month-by {
+  color: var(--ink-soft);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .audio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto 1fr;
+    grid-template-areas:
+      "head top"
+      "tracks months"
+      "tracks hours";
+    gap: 1.4em 3em;
+  }
+
+  .vol-2026 .audio-head { grid-area: head; }
+  .vol-2026 .audio-top {
+    display: block;
+    grid-area: top;
+  }
+  .vol-2026 .audio-tracks {
+    --v26-line: 2.2em;
+    grid-area: tracks;
+  }
+
+  .vol-2026 .audio-tracks li:nth-child(n + 6) {
+    display: flex;
+  }
+
+  .vol-2026 .audio-hours {
+    display: flex;
+    flex-direction: column;
+    grid-area: hours;
+    gap: 0.3em;
+    margin: 0;
+  }
+
+  .vol-2026 .audio-hours figcaption {
+    font-size: 0.68em;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .vol-2026 .audio-artists {
+    display: block;
+    margin: 0.5em 0 0;
+    padding-left: 1.4em;
+  }
+
+  .vol-2026 .audio-months {
+    grid-area: months;
+    gap: 0.45em 1.5em;
+    font-size: 0.72em;
+  }
+}
+
+/* ---- Reading room and Makerspace ----------------------------------------- */
+
+.vol-2026 .reading,
+.vol-2026 .maker {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9em;
+  height: 100%;
+}
+
+.vol-2026 .reading-stats {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.vol-2026 .reading-stats dd {
+  font-size: 1.6em;
+}
+
+.vol-2026 .reading-sites,
+.vol-2026 .maker-instances {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .reading-sites li,
+.vol-2026 .maker-instances li {
+  display: grid;
+  grid-template-columns: 1.4em minmax(0, 11em) 1fr auto;
+  align-items: center;
+  gap: 0.6em;
+  font-size: 0.9em;
+}
+
+.vol-2026 .maker-instances li {
+  grid-template-columns: minmax(0, 13em) 1fr auto;
+}
+
+.vol-2026 .reading-sites li:nth-child(n + 7) {
+  display: none;
+}
+
+.vol-2026 .reading-rank {
+  color: var(--margin);
+  font-weight: 700;
+}
+
+.vol-2026 .reading-host,
+.vol-2026 .maker-name {
+  overflow: hidden;
+  font-weight: 600;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.vol-2026 .maker-version {
+  font-size: 0.75em;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .reading-bar {
+  display: block;
+  height: 0.45em;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--paper-shade);
+}
+
+.vol-2026 .reading-bar span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--stamp-sky);
+}
+
+.vol-2026 .reading-visits,
+.vol-2026 .maker-hours {
+  font-size: 0.8em;
+  color: var(--ink-soft);
+  text-align: right;
+}
+
+.vol-2026 .reading-hours {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+  margin: auto 0 0;
+}
+
+.vol-2026 .reading-hours figcaption {
+  font-size: 0.68em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.vol-2026 .hour-strip {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.vol-2026 .hour-strip-base {
+  stroke: var(--ink-soft);
+  stroke-width: 0.5;
+  opacity: 0.4;
+}
+
+.vol-2026 .hour-strip-label {
+  font-family: var(--font-typed);
+  font-size: 7px;
+  fill: var(--ink-soft);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .reading,
+  .vol-2026 .maker {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    column-gap: 3em;
+    row-gap: 1.2em;
+  }
+
+  .vol-2026 .reading {
+    grid-template-areas:
+      "head sites"
+      "stats sites"
+      "hours sites";
+    grid-template-rows: auto auto 1fr;
+  }
+
+  .vol-2026 .maker {
+    grid-template-areas:
+      "head stats"
+      "map map"
+      "inst hours";
+    grid-template-rows: auto auto 1fr;
+  }
+
+  .vol-2026 .reading-head,
+  .vol-2026 .maker-head { grid-area: head; }
+  .vol-2026 .reading-stats { grid-area: stats; }
+  .vol-2026 .maker-stats { align-self: end; }
+  .vol-2026 .maker-map { grid-area: map; }
+  .vol-2026 .reading-sites { grid-area: sites; align-self: center; }
+  .vol-2026 .maker-instances { grid-area: inst; align-self: end; }
+  .vol-2026 .reading-hours { grid-area: hours; align-self: end; }
+
+  .vol-2026 .reading-sites li {
+    font-size: 1.05em;
+  }
+
+  .vol-2026 .reading-sites li:nth-child(n + 7) {
+    display: grid;
+  }
+}
+
+/* ---- Match records ------------------------------------------------------- */
+
+.vol-2026 .match {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9em;
+  height: 100%;
+}
+
+.vol-2026 .match-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
+  gap: 1em;
+}
+
+.vol-2026 .match-peak {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2em;
+  margin: 0.4em 0 0;
+}
+
+.vol-2026 .match-peak img {
+  width: 4.6em;
+  height: auto;
+  filter: drop-shadow(0 0.1em 0.2em oklch(0 0 0 / 0.25));
+}
+
+.vol-2026 .match-peak figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.2;
+}
+
+.vol-2026 .match-peak .typed {
+  font-size: 0.7em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .match-peak b {
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+.vol-2026 .match-stats dd {
+  font-size: 1.45em;
+}
+
+.vol-2026 .match-agents {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* One line per row, so a plain border draws the rule. The repeating gradient
+   from .on-lines antialiases unevenly at heights that aren't whole pixels. */
+.vol-2026 .match-agents li {
+  display: grid;
+  grid-template-columns: minmax(0, 7em) 1fr auto;
+  align-items: center;
+  gap: 0.6em;
+  height: 2.7em;
+  font-size: 0.9em;
+  background-image: none;
+  border-bottom: 1px solid var(--rule);
+}
+
+/* Portrait keeps four agents so the act chart has room. */
+.vol-2026 .match-agents li:nth-child(n + 5) {
+  display: none;
+}
+
+.vol-2026 .match-agent {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-weight: 600;
+}
+
+.vol-2026 .match-agent-icon {
+  position: relative;
+  flex: none;
+  width: 1.7em;
+  height: 1.7em;
+  overflow: hidden;
+  border-radius: 999px;
+  background: oklch(0.88 0.025 75);
+}
+
+.vol-2026 .match-agent-icon img {
+  object-fit: cover;
+}
+
+.vol-2026 .match-agent-stats {
+  font-size: 0.8em;
+  color: var(--ink-soft);
+  text-align: right;
+}
+
+.vol-2026 .match-months {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.4em;
+  min-height: 0;
+  margin: 0;
+}
+
+.vol-2026 .match-months-bars {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 0.5em;
+  min-height: 4em;
+}
+
+.vol-2026 .match-months-bars div {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.2em;
+  min-height: 0;
+  font-size: 0.62em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .match-months-bars i {
+  display: block;
+  width: 1.4em;
+  min-height: 0.15em;
+  border-radius: 999px;
+  background: var(--stamp-red);
+}
+
+.vol-2026 .match-act-name {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.vol-2026 .match-act-icon {
+  width: 2.8em;
+  height: auto;
+  margin-top: 0.2em;
+}
+
+.vol-2026 .match-act-rank {
+  white-space: nowrap;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .match {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    grid-template-areas:
+      "head agents"
+      "stats agents"
+      "months agents";
+    grid-template-rows: auto auto 1fr;
+    column-gap: 3em;
+    row-gap: 1.2em;
+  }
+
+  .vol-2026 .match-head { grid-area: head; }
+  .vol-2026 .match-stats { grid-area: stats; }
+  .vol-2026 .match-months { grid-area: months; flex: none; align-self: end; }
+  .vol-2026 .match-months-bars { flex: none; height: 11em; }
+  .vol-2026 .match-agents { grid-area: agents; align-self: center; }
+  .vol-2026 .match-agents li:nth-child(n + 5) { display: grid; }
+
+    .vol-2026 .match-agents li {
+    height: 2.9em;
+    font-size: 1.05em;
+  }
+}
+
+/* ---- Maps ---------------------------------------------------------------- */
+
+.vol-2026 .maps {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  height: 100%;
+}
+
+.vol-2026 .maps-col {
+  display: contents;
+}
+
+.vol-2026 .maps-group {
+  margin: 0;
+}
+
+.vol-2026 .maps-group ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9em;
+  margin: 0.45em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .match-map-photo {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  border: 0.22em solid oklch(0.99 0.005 85);
+  background: var(--ink);
+  box-shadow: 0 0.12em 0.35em oklch(0 0 0 / 0.25);
+}
+
+.vol-2026 .match-map-photo img {
+  object-fit: cover;
+}
+
+.vol-2026 .maps-worst .match-map-photo img {
+  filter: grayscale(0.85);
+}
+
+.vol-2026 .map-tile-name {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.4em;
+  margin-top: 0.4em;
+  font-size: 0.95em;
+}
+
+.vol-2026 .map-tile-name .typed {
+  font-size: 0.85em;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.vol-2026 .map-tile-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.3em;
+  margin: 0.3em 0 0;
+  padding-top: 0.3em;
+  border-top: 1px solid var(--rule);
+}
+
+.vol-2026 .map-tile-stats dt {
+  font-size: 0.62em;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .map-tile-stats dd {
+  margin: 0;
+  font-family: var(--font-title);
+  font-weight: 700;
+  font-size: 0.9em;
+}
+
+.vol-2026 .maps-best .map-tile-stats div:first-child dd { color: var(--stamp-grass); }
+.vol-2026 .maps-worst .map-tile-stats div:first-child dd { color: var(--stamp-red); }
+
+.vol-2026 .maps-all {
+  display: none;
+  margin: 0;
+}
+
+.vol-2026 .maps-all ol {
+  margin: 0.3em 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .maps-all li {
+  display: grid;
+  grid-template-columns: 5.5em 1fr 6.5em;
+  align-items: center;
+  gap: 0.6em;
+  font-size: 0.9em;
+}
+
+.vol-2026 .maps-all-name {
+  font-weight: 600;
+}
+
+/* Diverging from a centre line at 50%: wins go right in green, losses left in red. */
+.vol-2026 .maps-all-bar {
+  position: relative;
+  height: 0.5em;
+}
+
+.vol-2026 .maps-all-bar::before {
+  content: "";
+  position: absolute;
+  top: -0.35em;
+  bottom: -0.35em;
+  left: 50%;
+  width: 1px;
+  background: var(--ink-faint);
+}
+
+.vol-2026 .maps-all-bar i {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  border-radius: 999px;
+  background: var(--stamp-grass);
+}
+
+.vol-2026 .maps-all-bar i[data-down] {
+  right: 50%;
+  left: auto;
+  background: var(--stamp-red);
+}
+
+.vol-2026 .maps-all-n {
+  font-size: 0.8em;
+  color: var(--ink-soft);
+  text-align: right;
+  white-space: nowrap;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .maps {
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    column-gap: 3em;
+  }
+
+  .vol-2026 .maps-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.2em;
+  }
+
+  .vol-2026 .maps-col:last-child {
+    justify-content: center;
+  }
+
+  .vol-2026 .maps-all { display: block; }
+}
+
+/* ---- Special collections ------------------------------------------------- */
+
+.vol-2026 .sc {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9em;
+  height: 100%;
+}
+
+
+.vol-2026 .sc-list {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.vol-2026 .sc-item {
+  display: grid;
+  flex: 1;
+  grid-template-columns: 2.9em 1fr 6em;
+  align-items: center;
+  gap: 0.9em;
+}
+
+.vol-2026 .sc-item + .sc-item {
+  border-top: 0.06em dashed var(--ink-faint);
+}
+
+/* A square plate per project: its image, or a stamped initial. */
+.vol-2026 .sc-plate > * {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 0.2em;
+  box-shadow:
+    0 0.1em 0.25em oklch(0 0 0 / 0.25),
+    0 0 0 0.04em oklch(0 0 0 / 0.15);
+}
+
+.vol-2026 .sc-plate > span {
+  --ink: var(--stamp-sky);
+  background: color-mix(in oklch, var(--ink) 14%, var(--paper));
+  color: var(--ink);
+  font-size: 1.5em;
+  box-shadow: inset 0 0 0 0.06em color-mix(in oklch, var(--ink) 45%, transparent);
+}
+
+.vol-2026 .sc-plate > span[data-n="1"] { --ink: var(--stamp-sea); }
+.vol-2026 .sc-plate > span[data-n="2"] { --ink: var(--stamp-red); }
+
+.vol-2026 .sc-name a {
+  font-size: 1.05em;
+  text-decoration: none;
+}
+
+.vol-2026 .sc-kind {
+  margin-left: 0.5em;
+  font-size: 0.64em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .sc-pitch {
+  margin-top: 0.15em;
+  text-wrap: balance;
+  font-size: 0.72em;
+  line-height: 1.35;
+  color: var(--ink-soft);
+}
+
+/* Bars share a left edge down the list, so their lengths compare at a glance. */
+.vol-2026 .sc-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+  font-size: 0.64em;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.vol-2026 .sc-bar {
+  display: block;
+  height: 0.35em;
+  border-radius: 0.1em;
+  background: var(--stamp-sea);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .sc {
+    display: grid;
+    grid-template-columns: 0.7fr 1.6fr;
+    column-gap: 3em;
+  }
+
+  .vol-2026 .sc-item {
+    grid-template-columns: 3.4em 1fr 9em;
+    gap: 1.2em;
+  }
+
+  .vol-2026 .sc-pitch {
+    font-size: 0.8em;
+  }
+
+  .vol-2026 .sc-stats {
+    font-size: 0.72em;
+  }
+}
+
+/* ---- Real life: six photos taped to the card ------------------------------- */
+
+.vol-2026 .life {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+  height: 100%;
+}
+
+.vol-2026 .life-grid {
+  display: grid;
+  flex: 1;
+  grid-template-columns: repeat(2, minmax(0, 13.2em));
+  justify-content: space-evenly;
+  align-content: space-between;
+  gap: 0.6em 1.2em;
+  margin: 0;
+  padding: 0.4em 0 0;
+  list-style: none;
+}
+
+/* Only the photo tilts; the caption stays square so its text stays sharp. */
+.vol-2026 .life-photo {
+  aspect-ratio: 16 / 9;
+  border: 0.28em solid oklch(0.99 0.005 85);
+  box-shadow: 0 0.15em 0.4em oklch(0 0 0 / 0.28);
+}
+
+.vol-2026 .life-grid li:nth-child(odd) .life-photo { rotate: 0.7deg; }
+.vol-2026 .life-grid li:nth-child(even) .life-photo { rotate: -0.6deg; }
+
+.vol-2026 .life-photo img {
+  object-fit: cover;
+}
+
+.vol-2026 .card-body .life-date {
+  position: relative;
+  z-index: 2;
+  width: fit-content;
+  margin-top: -1.7em;
+  padding: 0.15em 0.6em 0.1em 0.5em;
+  background: var(--paper);
+  font-size: 0.64em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  line-height: 1.3;
+  text-transform: uppercase;
+  color: var(--margin);
+}
+
+.vol-2026 .card-body .life-name {
+  margin-top: 0.3em;
+  font-family: var(--font-title);
+  font-size: 0.85em;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .life-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-content: space-evenly;
+    gap: 0.7em 2.2em;
+  }
+
+  .vol-2026 .card-body .life-date {
+    font-size: 0.74em;
+  }
+
+  .vol-2026 .card-body .life-name {
+    font-size: 1.05em;
+  }
+}
+
+/* ---- Colophon --------------------------------------------------------------- */
+
+
+.vol-2026 .colophon-cols {
+  margin-top: 1.2em;
+  font-size: 0.66em;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.vol-2026 .colophon-cols p + p {
+  margin-top: 0.55em;
+}
+
+.vol-2026 .colophon-cols b {
+  margin-right: 0.35em;
+  font-family: var(--font-typed);
+  color: var(--ink);
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .colophon-cols {
+    columns: 2;
+    column-gap: 3em;
+    font-size: 0.95em;
+  }
+
+  .vol-2026 .colophon-cols p {
+    break-inside: avoid;
+  }
+}
+
+/* ---- See you next year ---------------------------------------------------- */
+
+.vol-2026 .card.goodbye::before,
+.vol-2026 .card.goodbye::after {
+  content: none;
+}
+
+.vol-2026 .goodbye img {
+  object-position: 28% 50%;
+}
+
+.vol-2026 .goodbye-text {
+  position: absolute;
+  inset: 24% 0 auto;
+  text-align: center;
+  color: var(--paper);
+  text-shadow: 0 0.05em 0.6em oklch(0.2 0.06 260 / 0.5);
+}
+
+.vol-2026 .goodbye-text h2 {
+  margin: 0;
+  font-size: 2.75em;
+  color: inherit;
+}
+
+.vol-2026 .goodbye-text p {
+  margin: 0.6em 0 0;
+}
+
+@container card (min-width: 760px) {
+  .vol-2026 .goodbye img {
+    object-position: 50% 100%;
+  }
+
+  .vol-2026 .goodbye-text {
+    top: 15%;
+  }
+
+  .vol-2026 .goodbye-text h2 {
+    font-size: 3.8em;
+  }
+
+  .vol-2026 .goodbye-text p {
+    font-size: 1.2em;
+  }
+}
