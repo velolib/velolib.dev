@@ -327,6 +327,11 @@ export const edition: AnnualEdition = {
       image: "/images/annual/2026/irl/04-30.webp",
     },
     {
+      day: "2026-05-11",
+      title: "Graduated",
+      image: "/images/annual/2026/irl/05-11.webp",
+    },
+    {
       day: "2026-08-31",
       title: "Moved to Shenzhen",
       image: "/images/annual/2026/irl/08-31.webp",
@@ -342,13 +347,8 @@ export const edition: AnnualEdition = {
       image: "/images/annual/2026/irl/10-18.webp",
     },
     {
-      day: "2026-11-15",
-      title: "Went to the beach",
-      image: "/images/annual/2026/irl/11-15.webp",
-    },
-    {
       day: "2026-11-29",
-      title: "PPIT Shenzhen emergency",
+      title: "Touching Grass",
       image: "/images/annual/2026/irl/11-29.webp",
     },
   ],
