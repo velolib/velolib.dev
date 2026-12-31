@@ -306,7 +306,7 @@
   box-shadow: none;
 }
 
-/* The link preview: the cover at 1200×630, with two rows of tiles instead of three. */
+/* The link preview: the cover at 1200×630, with the photo beside the title. */
 .vol-2026 .og-frame {
   width: 1200px;
   height: 630px;
@@ -320,17 +320,32 @@
   box-shadow: none;
 }
 
-.vol-2026 .og-frame .card::after,
-.vol-2026 .og-frame .cover-grid span:first-child,
-.vol-2026 .og-frame .cover-grid span:nth-child(n + 10) {
+.vol-2026 .og-frame .card::after {
   display: none;
 }
 
-.vol-2026 .og-frame .cover-main {
-  font-size: 1.55em;
+.vol-2026 .og-frame .card.cover {
+  flex-direction: row;
+  align-items: center;
 }
 
-/* ---- Cover: a plain grid of photos and stills, with the title under it ---- */
+.vol-2026 .og-frame .cover-photo {
+  flex: none;
+  width: 500px;
+  height: 100%;
+  aspect-ratio: auto;
+}
+
+.vol-2026 .og-frame .cover-photo img {
+  object-position: 42% 0;
+}
+
+.vol-2026 .og-frame .cover-main {
+  padding-block: 0;
+  font-size: 1.5em;
+}
+
+/* ---- Cover: one photo, with the title under it --------------------------- */
 
 .vol-2026 .card.cover {
   display: flex;
@@ -341,17 +356,16 @@
   content: none;
 }
 
-.vol-2026 .cover-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-}
-
-.vol-2026 .cover-grid span {
+.vol-2026 .cover-photo {
   position: relative;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 4 / 3;
 }
 
-.vol-2026 .cover-grid img,
+.vol-2026 .cover-photo img {
+  object-fit: cover;
+  object-position: 48% 0;
+}
+
 .vol-2026 .goodbye img {
   object-fit: cover;
 }
@@ -388,8 +402,8 @@
 }
 
 @container card (min-width: 760px) {
-  .vol-2026 .cover-grid {
-    grid-template-columns: repeat(4, 1fr);
+  .vol-2026 .cover-photo {
+    aspect-ratio: 64 / 27;
   }
 
   .vol-2026 .cover-main {
@@ -1810,6 +1824,7 @@
 
 .vol-2026 .pick-blurb-ig {
   font-size: 0.95em;
+  text-wrap: pretty;
 }
 
 .vol-2026 .pick-runners {

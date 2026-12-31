@@ -1,14 +1,6 @@
 import Image from "next/image"
 
-import { edition, fmt, plateOf, snapshot, titles } from "./data"
-
-/** The grid reads left to right: a real-life photo ("photo") or the still for a month. */
-const GRID = ["photo", 1, "photo", 3, 6, "photo", 7, "photo", 8, "photo", "photo", 11] as const
-
-const photos = edition.irl.map((item) => item.image)
-const TILES = GRID.map((slot, i) =>
-  slot === "photo" ? photos[GRID.slice(0, i).filter((s) => s === "photo").length] : plateOf(slot)
-).filter(Boolean)
+import { edition, fmt, snapshot, titles } from "./data"
 
 export function Cover() {
   const { watching, writing, code } = snapshot
@@ -16,12 +8,15 @@ export function Cover() {
   return (
     <div className="card-frame" id="cover">
       <article className="card cover" aria-labelledby="cover-title">
-        <div className="cover-grid" aria-hidden>
-          {TILES.map((src) => (
-            <span key={src}>
-              <Image src={src} alt="" fill sizes="(min-width: 1100px) 280px, 34vw" />
-            </span>
-          ))}
+        <div className="cover-photo">
+          {/* The same sunset as the closing card, cropped to the road sign. */}
+          <Image
+            src="/images/annual/2026/cover.webp"
+            alt="A pedestrian crossing sign in front of a pink and blue sunset sky"
+            fill
+            preload
+            sizes="(min-width: 1100px) 1100px, 134vw"
+          />
         </div>
         <div className="cover-main">
           <h1 id="cover-title" className="title">

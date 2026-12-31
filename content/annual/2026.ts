@@ -13,9 +13,9 @@ export const edition: AnnualEdition = {
     Gem: {
       slug: "cosmic-princess-kaguya",
       blurb:
-        "Uniquely breathtaking and made with incredible amounts of love. I thoroughly enjoyed every song, every concert, and every single scene just by the animation alone. Kaguya and Iroha's relationship is just as believably beautiful. It was also my first YURI, and I really liked that part. Some of the original songs have become staples of my playlist.",
+        "Uniquely breathtaking and made with incredible amounts of love. I thoroughly enjoyed every song, every concert, and every single scene just by the animation alone. Kaguya and Iroha's relationship is just as believably beautiful. It was also my first GL, and I really liked that part. Some of the original songs have become staples of my playlist.",
       igBlurb:
-        "Uniquely breathtaking and made with incredible amounts of love. I thoroughly enjoyed every song, every concert, and every single scene. It was also my first YURI.",
+        "Uniquely breathtaking and made with incredible amounts of love. I thoroughly enjoyed every song, every concert, and every single scene. It was also my first GL.",
       runnersUp: ["you-and-i-are-polar-opposites", "project-hail-mary"],
     },
     Mid: {
@@ -23,7 +23,7 @@ export const edition: AnnualEdition = {
       blurb:
         "There's nothing about Journal with Witch that screams \"this has to be an anime\". The routine yet moody art style, while good in its own right, serves as the perfect vehicle to deliver incredibly profound stories about people, their lives, growing up, and the struggle within themselves. It's a slow burn from start to finish that is simply about the daily lives of people.",
       igBlurb:
-        "It's a slow burn from start to finish that is simply about the daily lives of people.",
+        "It's like a portrayal of real life, where you only really remember the interesting moments, even if the boring moments are what really move your life.",
       runnersUp: [
         "the-klutzy-class-monitor-and-the-girl-with-the-short-skirt",
         "botan-kamiina-fully-blossoms-when-drunk",
