@@ -311,7 +311,7 @@ export const edition: AnnualEdition = {
     ぴ: "Pi",
     メガネを外して: "Lose the Frames",
     "風の中は走るっきゃないっ！": "Gotta Run in the Wind!",
-    芽吹くとき: "When It Buds",
+    芽吹くとき: "Blooming With You",
     逆様: "Upside Down",
   },
   // Prism instance folders → names on the card. Both GTNH packs count as one.
